@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="be6292ad84"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
+<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="e6f7b6a222"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
@@ -9,7 +9,7 @@
 <title>Una carta para ti</title>
 <script>
 // Lo único que hay que cambiar para personalizar la carta.
-const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","Hace frío acá arriba","¿Ya viste el moño?","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Traigo una carta para ti","Gírale a la isla, ándale","El mono de nieve no deja de verme","Se me está congelando la nariz","Ya me cansé de estar parado","Este suéter pica","Súbele a la música","¿A poco no quedó chido el árbol?","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","cancion":"luces","cifrado":"M3fr0V2G2IihgZ79SWg9UajFoN4urLSTVK9cvR0SaCc-W6uRvcMQo01GdrABel_FgHYlBHdoRKRWmE90De1_ssETjvryy_Q7Fzj1_Bx8wu_GjqCfYK9RKOvHwTDqempo6MX3yK7BP0u8C6oKLWemOUdN8_O3yEVr-bLzfIrgcN3_KtI5AjhOP-kPP1LNYarcwVC13mkPqA9kkIGfdUdA53uDAnaYv9UOHXLcn5F8f9gM0gxVt2s61j-8FjIZy6mQ7SFnstqCMUCRK0me9fd5FeKlK8K6L7VqY8LjuhgXOyKEc1Pydh1VeUJIuQ7DOLcNreb1yWb8qCKCJQ6bIFAPSkc"};
+const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","Hace frío acá arriba","¿Ya viste el moño?","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Traigo una carta para ti","Gírale a la isla, ándale","El mono de nieve no deja de verme","Se me está congelando la nariz","Ya me cansé de estar parado","Este suéter pica","Súbele a la música","¿A poco no quedó chido el árbol?","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","cancion":"luces","cifrado":"GtYcsD-uI54IBXgPROf0oepUBNY844gRJJ1lxHM1c1GXe3vfLXIv6HYixkVW01jIBZl2mw8WA391heImkpVtLI0YQmqWFTCqHFFHzbr6VAgxCilvgouSCbr0tHYY9cGrJJKrDZhqV39AnpsoCxiL9qW5Biqz1OSooZEHZxGxy1p_SWtfbBkuCJb547ZHIk6CV6ZH4pEfAFfkM1BM1t3IxApAB8Ec6XRNCaGqb3NK3d0pyx3chmpzL_w09MvLy7rcSEXD1s3AsZTec4iv-mvojOv0MxHRghnQOjxsChTXUdts7Kj4Z_dBcGjjU1_iqhAgatpvdUW1obHpINsvnQ4bVF4"};
 </script>
 <style>
 *{box-sizing:border-box;margin:0}
@@ -139,7 +139,7 @@ button:focus-visible{outline:2px solid #ffd27a;outline-offset:5px;border-radius:
 </style>
 </head>
 <body>
-<canvas id="lienzo3d" aria-label="Isla flotante con un árbol de Navidad. Arrastra para girarla. Toca la mano del muñequito para leer la carta."></canvas>
+<canvas id="lienzo3d" aria-label="Isla flotante con un árbol de Navidad. Toca la mano del muñequito para leer la carta. Con el botón Ver isla se ve completa y se puede girar."></canvas>
 <button class="sobre" id="sobre" aria-label="Abrir la carta" hidden>
   <span class="fondo"></span>
   <span class="hoja"></span>
@@ -162,6 +162,7 @@ button:focus-visible{outline:2px solid #ffd27a;outline-offset:5px;border-radius:
 <div class="controles">
   <button id="animar" hidden>Ver con animación</button>
   <button id="otra" hidden>Ver otra vez</button>
+  <button id="vista">Ver isla</button>
   <button id="musica" hidden>Quitar música</button>
 </div>
 
@@ -210,7 +211,7 @@ function escribirCarta() {
   }
   const ir = document.createElement("button");
   ir.className = "ir"; ir.textContent = "Ver la isla";
-  ir.onclick = e => { e.stopPropagation(); terminar(letras); verIsla(true); };
+  ir.onclick = e => { e.stopPropagation(); terminar(letras); ponerVista(false); verIsla(true); };
   carta.append(ir);
   return letras;
 }
@@ -221,9 +222,20 @@ const escena3d = (fn, ...a) => window.escena && window.escena[fn](...a);
 let etapa = "isla", luces = 1;
 function ponerEtapa(e) { etapa = e; escena3d("modo", e); }
 function encender(p) { luces = p; escena3d("luz", p); }
-addEventListener("escena-lista", () => { escena3d("quieto", calmado); escena3d("modo", etapa); escena3d("luz", luces); });
+addEventListener("escena-lista", () => { escena3d("quieto", calmado); escena3d("cerca", cerca); escena3d("modo", etapa); escena3d("luz", luces); });
+
+// La página abre de cerca, frente al muñequito. El botón de arriba cambia entre verlo de cerca y ver toda la isla.
+let cerca = true;
+function ponerVista(si, avisar = true) {
+  cerca = si;
+  $("vista").textContent = si ? "Ver isla" : "Ver de cerca";
+  if (avisar) escena3d("cerca", si);
+}
+$("vista").onclick = () => ponerVista(!cerca);
+addEventListener("vista-cerca", e => ponerVista(e.detail, false));
 
 function verIsla(si) {
+  $("vista").hidden = !si;
   $("carta").classList.toggle("ver", !si);
   $("titulo").classList.toggle("ver", si);
   $("cambio").hidden = true;
@@ -398,7 +410,7 @@ const MUSICA = (() => {
 
 let pista, audio, salidaMusica, sonando = true, video, videoListo = false, videoFalla = false, videoSuena = false, abierta = false;
 const NIVEL = 1.5;
-const boton = () => { $("musica").hidden = false; $("musica").textContent = sonando ? "Quitar música" : "Poner música"; };
+const boton = () => { $("musica").textContent = sonando ? "Quitar música" : "Poner música"; };
 
 // El video de YouTube es la música. Si no carga, toca la pieza de respaldo.
 if (CARTA.youtube && location.protocol.startsWith("http")) {
@@ -1560,21 +1572,23 @@ function medir(){
 addEventListener('resize',medir);
 let pulso=null;
 lienzo.addEventListener('pointerdown',e=>{toque={x:e.clientX,y:e.clientY};pulso={x:e.clientX,y:e.clientY,t:performance.now()};lienzo.setPointerCapture(e.pointerId);});
-lienzo.addEventListener('pointermove',e=>{ if(!toque||modo==='sobre')return; giro-=(e.clientX-toque.x)*.006; elev=T.MathUtils.clamp(elev+(e.clientY-toque.y)*.003,-.38,.55); toque={x:e.clientX,y:e.clientY}; ultimo=reloj; });
+lienzo.addEventListener('pointermove',e=>{ if(!toque||modo==='sobre'||cerca)return; giro-=(e.clientX-toque.x)*.006; elev=T.MathUtils.clamp(elev+(e.clientY-toque.y)*.003,-.38,.55); toque={x:e.clientX,y:e.clientY}; ultimo=reloj; });
 for(const n of ['pointerup','pointercancel']) lienzo.addEventListener(n,e=>{
   toque=null;
-  // Un toque corto sobre el muñequito lo apachurra
+  // De lejos, un toque corto sobre el muñequito acerca la cámara. De cerca, la mano abre la carta y el resto lo apachurra
   if(n!=='pointerup'||!pulso||modo!=='isla'||performance.now()-pulso.t>600||Math.hypot(e.clientX-pulso.x,e.clientY-pulso.y)>12) return;
-  // Si el toque cae en la mano del sobre, se abre la carta
-  const m=dondeMano(); if(m&&Math.hypot(m.x-e.clientX,m.y-e.clientY)<m.r){ cartaVista=true; finFrase=-1; acerca=0; dispatchEvent(new Event('toca-sobre')); return; }
+  const m=dondeMano(), dioMano=!!m&&Math.hypot(m.x-e.clientX,m.y-e.clientY)<m.r;
   rayo.setFromCamera(new T.Vector2(e.clientX/W*2-1,1-e.clientY/H*2),camara);
-  if(rayo.intersectObject(monito.userData.zona).length){ monito.userData.toca(); decir(FRASES.apachurro,2.3); proximaFrase=3.3; acercar(); }
+  const dioCuerpo=rayo.intersectObject(monito.userData.zona).length>0;
+  if(!cerca){ if(dioMano||dioCuerpo) ponerCerca(true,true); return; }
+  if(dioMano){ cartaVista=true; finFrase=-1; dispatchEvent(new Event('toca-sobre')); return; }
+  if(dioCuerpo){ monito.userData.toca(); decir(FRASES.apachurro,2.3); proximaFrase=3.3; }
 });
 
 // ---- Globito de lo que dice el muñequito ----
 const rayo=new T.Raycaster(), globo=document.getElementById('globo'), coronilla=new T.Vector3();
 const FRASES=typeof CARTA!=='undefined'&&CARTA.frases?{sueltas:CARTA.frases,apachurro:CARTA.apachurro,mano:CARTA.fraseMano}:{sueltas:[],apachurro:'',mano:''};
-let proximaFrase=3.5, finFrase=-1, turnoFrase=0, sueltaN=0, acerca=0, cartaVista=false;
+let proximaFrase=3.5, finFrase=-1, turnoFrase=0, sueltaN=0, cerca=true, cartaVista=false;
 // Dónde queda en la pantalla la mano con el sobre, con un radio cómodo para el dedo. Nada si el árbol la tapa
 const enMano=new T.Vector3();
 function dondeMano(){
@@ -1583,8 +1597,12 @@ function dondeMano(){
   const d=camara.position.distanceTo(enMano); enMano.project(camara);
   return {x:(enMano.x+1)/2*W,y:(1-enMano.y)/2*H,r:Math.max(26,.34*H/(2*d*Math.tan(camara.fov*Math.PI/360)))};
 }
-// Al tocarlo, la cámara se le acerca un rato para verle la cara
-function acercar(){ acerca=7.5; const d=-.025-giro, vuelta=Math.PI*2; giro+=((d+Math.PI)%vuelta+vuelta)%vuelta-Math.PI; }
+// De cerca la cámara se queda frente al muñequito; así abre la página. De lejos se ve toda la isla y se puede girar
+function ponerCerca(si,avisa){
+  cerca=si;
+  if(si){ const d=-.025-giro, vuelta=Math.PI*2; giro+=((d+Math.PI)%vuelta+vuelta)%vuelta-Math.PI; elev=0; } else encuadre();
+  if(avisa) dispatchEvent(new CustomEvent('vista-cerca',{detail:si}));
+}
 function decir(texto,dura){ if(!texto) return; globo.textContent=texto; finFrase=reloj+dura; monito.userData.habla(Math.min(1.8,.4+texto.length*.05)); }
 function ponerGlobo(dt){
   if(modo==='isla'&&FRASES.sueltas.length){ proximaFrase-=dt; if(proximaFrase<0&&reloj>finFrase){
@@ -1611,8 +1629,8 @@ function cuadro(ahora){
 }
 function paso(dt){
   const tm=quieto?0:dt, k=quieto?1:1-Math.exp(-dt*ritmo);
-  if(!quieto&&modo!=='sobre'&&reloj-ultimo>2.5&&!toque&&acerca<=0) giro+=dt*.045;
-  if(acerca>0){ acerca-=dt; if(acerca<=0||modo!=='isla'){ acerca=0; encuadre(); } else Object.assign(meta,{dist:W/H<.9?12.5:10,y:1.75,ox:0,oy:.03}); }
+  if(!quieto&&modo!=='sobre'&&reloj-ultimo>2.5&&!toque&&!cerca) giro+=dt*.045;
+  if(cerca&&modo==='isla') Object.assign(meta,{dist:W/H<.9?12.5:10,y:1.75,ox:0,oy:.03});
   meta.az=modo==='sobre'?-.55:.30+giro; meta.el=(modo==='sobre'?.10:.17)+elev;
   for(const q in v) v[q]+=(meta[q]-v[q])*(q==='az'&&toque?Math.min(1,dt*14):k);
   const ce=Math.cos(v.el); camara.position.set(Math.sin(v.az)*ce*v.dist,v.y+Math.sin(v.el)*v.dist,Math.cos(v.az)*ce*v.dist); camara.lookAt(0,v.y,0);
@@ -1630,7 +1648,8 @@ function paso(dt){
 }
 window.escena={
   video(si){ conVideo=si; encuadre(); },
-  modo(m){ modo=m; ritmo=m==='carta'?.95:1.5; if(m==='sobre'){giro=0;elev=0;} encuadre(); },
+  modo(m){ modo=m; ritmo=m==='carta'?.95:1.5; if(m==='sobre'){giro=0;elev=0;} encuadre(); if(m==='isla'&&cerca) ponerCerca(true); },
+  cerca(si){ ponerCerca(si); },
   luz(p){luzMeta=p;}, quieto(q){quieto=q;}, _v:v, _mano:dondeMano, _info:()=>({tri:(()=>{render.info.autoReset=false;render.info.reset();render.setRenderTarget(null);render.render(mundo,camara);const n=[render.info.render.triangles,render.info.render.calls];render.info.autoReset=true;return n;})(),dpr:render.getPixelRatio(),bloom:resplandor.enabled})
 };
 medir(); encuadre(); Object.assign(v,meta); pintarFocos();
