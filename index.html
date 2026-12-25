@@ -1,15 +1,14 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="3677cf87b3"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
+<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="c9bf82dce1"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#04090d">
 <title>Una carta para ti</title>
 <script>
-// Lo único que hay que cambiar para personalizar la carta.
-const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"moñoSeCae":["¡Te dije que no lo jalaras!","A ver, tantita magia...","Listo. Ya no le muevas, ¿eh?"],"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo","No lo jales, que se desamarra","Si se cae, me aplasta","Me tardé más en el moño que en todo lo demás","Dicen que está chueco, yo lo veo bien","El tuyo quedó más bonito, ya sé","No alcanzo a acomodarlo, estoy muy chaparro","Con ese moño hasta yo parezco regalo","Lo amarré yo solito, ¿eh?"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido","No lo piques, que se enoja","Ese mono trae algo contra mí","Ni lo voltees a ver, se crece"],"bolazo":["¿Nunca te han puesto una verguiza {hora}?","¡Órale! ¿Y yo qué te hice?","Síguele y te pongo al sol","A la otra te quito la zanahoria","Te salvas porque es Navidad","¡En la cara no, que me tardé en peinarme!","Ya estuvo, mono, te voy a derretir"],"bolsa":["Esas son para ti","No se vale abrirlas antes de tiempo"]},"cancion":"luces","cifrado":"JH9pJyEvFQM5m4sZaNz_lhSk4vnXZkFBpcgryg9a9YglK-rGZQL4ds0SOSxcBHk5Lxynshow8oH8eOptxfskdHytPUq90RZIGiPR424IY7L7R5Do6KcOieLH234YI8nqmlKIgCXH9J2LTlUpc-qT8Sm-lg04EimsGeyggDpJIEy44aKUx2opV4dkgPKM5D4Z_NfY1c_65A5MgG04eoKzY8lHQjythJDS0uz64ggGsPoQQAJ7vDY28qSyzwFkDugedVTHwXeMiwOA5DfyGUpJa9IMGOTYSeZ1BJgRPUDTDqmhjCWq_aSFf6SMLzqbSsVHH3A3g5U86XwGzo1gwqP6Xwg"};
+const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"moñoSeCae":["¡Te dije que no lo jalaras!","A ver, tantita magia...","Listo. Ya no le muevas, ¿eh?"],"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo","No lo jales, que se desamarra","Si se cae, me aplasta","Me tardé más en el moño que en todo lo demás","Dicen que está chueco, yo lo veo bien","El tuyo quedó más bonito, ya sé","No alcanzo a acomodarlo, estoy muy chaparro","Con ese moño hasta yo parezco regalo","Lo amarré yo solito, ¿eh?"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido","No lo piques, que se enoja","Ese mono trae algo contra mí","Ni lo voltees a ver, se crece"],"bolazo":["¿Nunca te han puesto una verguiza {hora}?","¡Órale! ¿Y yo qué te hice?","Síguele y te pongo al sol","A la otra te quito la zanahoria","Te salvas porque es Navidad","¡En la cara no, que me tardé en peinarme!","Ya estuvo, mono, te voy a derretir"],"bolsa":["Esas son para ti","No se vale abrirlas antes de tiempo"]},"cancion":"luces","cifrado":"RuC4zh6hsBQfTwRyE4KVtzR2vv4ZeJ7g0ukYVlqlGp6GFqAAV93nnhjpJKfnwZ9aRHTcyJmXsVpxbSzsTGOUNEuFAIFP3SC0ybU_OR_RLZzXBqU_GhBHrYFgp8wnFbnwKTw3_M19d6Ep77VtZic89aFqzEFS03a26S7C2blbR4orbDhBFg9ghEWRMDBCFCBxKZCaeEVSBJnMhXZNHpPn3GJHhd40sNy9v6NewWutRbynZt3sDx3zt6e8V2hXGwGZgZyxiLtqj93is1ScnVDevpECpXZ1W1sM3Cr8GxmLGq-bdeOxUiammypO7FP2WVpwJPHihyH1exLQTvS_27j4ZDM"};
 </script>
 <style>
 *{box-sizing:border-box;margin:0}
@@ -23,7 +22,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 button:focus-visible{outline:2px solid #ffd27a;outline-offset:5px;border-radius:8px}
 #lienzo3d{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
 #lienzo3d:active{cursor:grabbing}
-/* Sobre */
 .sobre{
   position:fixed;z-index:4;left:50%;top:36%;width:min(78vw,340px);aspect-ratio:3/2;
   transform:translate(-50%,-50%);padding:0;perspective:900px;
@@ -63,7 +61,6 @@ button:focus-visible{outline:2px solid #ffd27a;outline-offset:5px;border-radius:
 .rotulo span{display:block;margin-top:8px;font-size:1rem;color:#d5dfd9}
 .oculto{opacity:0!important;pointer-events:none}
 
-/* Carta */
 .carta{
   position:fixed;z-index:5;left:50%;bottom:max(16px,env(safe-area-inset-bottom));
   width:min(92vw,520px);max-height:48svh;overflow-y:auto;overscroll-behavior:contain;
@@ -134,7 +131,6 @@ button:focus-visible{outline:2px solid #ffd27a;outline-offset:5px;border-radius:
   .sobre{top:29%}
   .rotulo{top:calc(29% + min(26vw,114px) + 20px)}
 }
-/* Equipos con las animaciones apagadas: todo aparece sin movimiento. */
 .calmado *{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}
 </style>
 </head>
@@ -174,7 +170,6 @@ document.documentElement.classList.toggle("calmado", calmado);
 let relojes = [];
 const luego = (fn, ms) => relojes.push(setTimeout(fn, ms));
 
-// Sello de cera: dos mitades iguales recortadas por una grieta.
 const cera = `<svg viewBox="0 0 100 100"><path d="M50 3C63 1 70 9 80 14S97 32 96 46 97 69 87 80 66 97 52 96 27 97 17 85 2 65 4 51 5 28 17 18 37 5 50 3Z" fill="#d9a441"/><circle cx="50" cy="50" r="33" fill="#c58f30"/><path d="M50 26v48M29 38l42 24M71 38 29 62M43 30l7 7 7-7M43 70l7-7 7 7" stroke="#f6d68c" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`;
 $("sello").innerHTML = `<i>${cera}</i><i>${cera}</i>`;
 $("para").textContent = CARTA.para;
@@ -210,22 +205,18 @@ function escribirCarta() {
     carta.append(a);
   }
   const ir = document.createElement("button");
-  // Al cerrar la carta, la cámara regresa de cerca con el muñequito
   ir.className = "ir"; ir.textContent = "Cerrar carta";
   ir.onclick = e => { e.stopPropagation(); terminar(letras); ponerVista(true); verIsla(true); };
   carta.append(ir);
   return letras;
 }
 
-// La carta funciona aunque la escena 3D no cargue.
 const escena3d = (fn, ...a) => window.escena && window.escena[fn](...a);
-// Se entra directo a la isla, con las luces prendidas. La carta la trae el muñequito en la mano.
 let etapa = "isla", luces = 1;
 function ponerEtapa(e) { etapa = e; escena3d("modo", e); }
 function encender(p) { luces = p; escena3d("luz", p); }
 addEventListener("escena-lista", () => { escena3d("quieto", calmado); escena3d("cerca", cerca); escena3d("modo", etapa); escena3d("luz", luces); });
 
-// La página abre de cerca, frente al muñequito. El botón de arriba cambia entre verlo de cerca y ver toda la isla.
 let cerca = true;
 function ponerVista(si, avisar = true) {
   cerca = si;
@@ -269,7 +260,6 @@ function abrir() {
     carta.scrollTop = 0;
     carta.focus({ preventScroll: true });
     if (calmado) return terminar(letras);
-    // Un toque sobre la carta muestra todo de una vez.
     carta.onclick = () => terminar(letras);
     letras.forEach((l, i) => luego(() => {
       l.classList.add("on");
@@ -283,8 +273,6 @@ function abrir() {
 
 $("sobre").onclick = abrir;
 
-// Tocar la mano del muñequito abre la carta. La primera vez se escribe sola; después sale ya escrita.
-// Publicada, el texto de la carta va cifrado y la llave viene en la liga del QR, después del #.
 const textoListo = (async () => {
   if (!CARTA.cifrado) return;
   try {
@@ -331,7 +319,6 @@ $("otra").onclick = () => {
   $("sobre").focus();
 };
 
-// ---- Música tocada por el navegador: dos piezas originales y cuatro melodías de dominio público ----
 const MUSICA = (() => {
   const SEMI = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
   const midi = n => { const m = n.match(/^([A-G])([#b]?)(\d)$/); return 12 * (+m[3] + 1) + SEMI[m[1]] + (m[2] === "#" ? 1 : m[2] === "b" ? -1 : 0); };
@@ -358,7 +345,6 @@ const MUSICA = (() => {
       notas: "G4 1 C5 1 C5 .5 D5 .5 C5 .5 B4 .5 A4 1 A4 1 A4 1 D5 1 D5 .5 E5 .5 D5 .5 C5 .5 B4 1 G4 1 G4 1 E5 1 E5 .5 F5 .5 E5 .5 D5 .5 C5 1 A4 1 G4 .5 G4 .5 A4 1 D5 1 B4 1 C5 2 G4 1 C5 1 C5 1 C5 1 B4 2 B4 1 C5 1 B4 1 A4 1 G4 2 D5 1 E5 1 D5 1 C5 1 G5 1 G4 1 G4 .5 G4 .5 A4 1 D5 1 B4 1 C5 2",
       acordes: "C F D G E Am G C C G D G C C G C" }
   };
-  // Convierte la canción en una lista de notas con su tiempo en segundos.
   function eventos(c) {
     const p = c.notas.split(" "), ac = c.acordes.split(" "), ev = []; let b = 0;
     for (let i = 0; i < p.length; i += 2) { ev.push({ t: b, n: midi(p[i]), v: 1, d: Math.max(1.4, p[i + 1] * c.pulso * 1.7), tipo: c.timbre });
@@ -373,7 +359,6 @@ const MUSICA = (() => {
     ev.forEach(e => e.t *= c.pulso);
     return { ev: ev.sort((x, y) => x.t - y.t), dura: ac.length * c.tiempos * c.pulso };
   }
-  // Salida con eco de salón
   function salida(ctx, nivel) {
     const s = ctx.createGain(), seco = ctx.createGain(), eco = ctx.createConvolver(), hum = ctx.createGain(), L = Math.floor(ctx.sampleRate * 2.6), b = ctx.createBuffer(2, L, ctx.sampleRate);
     for (let c = 0; c < 2; c++) { const d = b.getChannelData(c); let y = 0; for (let i = 0; i < L; i++) { y += ((Math.random() * 2 - 1) - y) * .35; d[i] = y * Math.pow(1 - i / L, 3.2); } }
@@ -400,7 +385,6 @@ const MUSICA = (() => {
       o.connect(g).connect(filtro); o.start(t); o.stop(t + d + T.ataque + .05);
     }
   }
-  // Toca en bucle; programa las notas con poco adelanto. Regresa cómo detenerla.
   function tocar(ctx, dest, clave) {
     const { ev, dura } = eventos(CANCIONES[clave]); let i = 0, t0 = ctx.currentTime + .35;
     const avanza = () => { while (t0 + ev[i].t < ctx.currentTime + 1.4) { const t = t0 + ev[i].t; if (t > ctx.currentTime - .05) nota(ctx, dest, ev[i], Math.max(t, ctx.currentTime)); if (++i === ev.length) { i = 0; t0 += dura + CANCIONES[clave].pulso; } } };
@@ -413,7 +397,6 @@ let pista, audio, salidaMusica, sonando = true, video, videoListo = false, video
 const NIVEL = 1.5;
 const boton = () => { $("musica").textContent = sonando ? "Quitar música" : "Poner música"; };
 
-// El video de YouTube es la música. Si no carga, toca la pieza de respaldo.
 if (CARTA.youtube && location.protocol.startsWith("http")) {
   window.onYouTubeIframeAPIReady = () => {
     video = new YT.Player("video", {
@@ -443,9 +426,7 @@ function tocar() {
     const a = pista = precarga ?? new Audio(CARTA.audio);
     a.loop = true;
     a.onerror = falla;
-    // La primera vez se salta el silencio con que empieza la grabación
     if (!a.played.length && !a.currentTime) a.currentTime = CARTA.audioDesde ?? 0;
-    // Si el navegador todavía no deja sonar, se intenta otra vez en el siguiente toque
     a.play().then(boton).catch(e => { if (e.name !== "NotAllowedError") return falla(); if (pista === a) pista = null; });
     return;
   }
@@ -456,12 +437,9 @@ function tocar() {
     document.documentElement.classList.add("con-video");
     escena3d("video", true);
     video.playVideo();
-    // Algunos celulares piden tocar el video para que suene.
     setTimeout(() => { if (video && !videoSuena) $("avisoVideo").hidden = false; }, 3000);
   } else setTimeout(() => { if (!videoListo) respaldo(); }, location.protocol.startsWith("http") && CARTA.youtube ? 5000 : 0);
 }
-// La canción se baja desde que abre la página y se intenta que suene sola. Casi todos los celulares lo impiden
-// hasta que la persona toca la pantalla; entonces arranca al instante con el primer toque, porque ya está bajada.
 let precarga = null;
 if (CARTA.audio) { precarga = new Audio(CARTA.audio); precarga.preload = "auto"; precarga.loop = true; precarga.load(); }
 const GESTOS = ["pointerdown", "pointerup", "touchstart", "touchend", "click", "keydown"];
@@ -589,7 +567,6 @@ function pbr(color                       , roughness = .62, metalness = 0) {
   return new T.MeshStandardMaterial({ color, roughness, metalness });
 }
 
-// Bake rigid parts once. A draw call per material keeps all six keepsakes visible together.
 class Workshop {
           batches = new Map                            ();
           names           = [];
@@ -766,7 +743,6 @@ function snowyIsland(m               ){
     const piece=mesh(shard,m.rock);piece.position.set(x,y,z);piece.rotation.set((rnd()-.5)*.67,0,(rnd()-.5)*.72);piece.userData.restHeight=y;rockShards.add(piece);
   }
 
-  // Each branch carries a wind-bent, snow-loaded top and a ragged underside.
   const tree=(x       ,z       ,h       )=>{
     const floor=top(x,z)+.035, phase=rnd()*tau;
     for(let l=0;l<10;l++){
@@ -793,8 +769,6 @@ function snowyIsland(m               ){
   };
   const positions=[[4.4,.20,2.58],[5.65,1.1,1.48],[4.84,2.60,1.36],[4.28,-2.31,2.99],[-5.48,-.65,2.52],[-4.88,1.32,2.09],[-5.86,1.14,1.21],[-3.32,-3.80,2.35],[-1.49,-4.50,1.57],[.62,-4.26,2.67],[2.39,-4.10,2.19],[-3.94,3.20,.84],[2.12,3.57,.69],[-5.06,-2.16,1.48],[3.91,3.21,.91]];
   for(const [x,z,h] of positions)tree(x,z,h);
-  // Bake occlusion into the low snow bank around both foundations. Branches and
-  // cornices above the snow line retain their cold sky illumination.
   for(let i=0;i<cap.p.length;i+=3){
     const x=cap.p[i],y=cap.p[i+1],z=cap.p[i+2];
     if(y>.34)continue;
@@ -819,8 +793,6 @@ function meteorBelt(beaconFrame          ,glint        ) {
   ring.rotation.set(.32,-.11,.26);
   const rnd=seededRandom(1373);
   const iceMat=new T.MeshPhysicalMaterial({color:0x8ac0cf,emissive:0x476b79,emissiveIntensity:.18,roughness:.17,metalness:.18,clearcoat:.65,flatShading:true,transparent:true,opacity:.76,depthWrite:false});
-  // The orbit sits below the lantern. Use the sweep's azimuth across its tilted
-  // plane, then let only the grazing fracture faces carry the strongest return.
   iceMat.onBeforeCompile=shader=>{
     shader.uniforms.beaconFrame={value:beaconFrame};
     shader.uniforms.beaconGlint={value:glint};
@@ -838,7 +810,6 @@ function meteorBelt(beaconFrame          ,glint        ) {
     );
   };
   function brokenCrystal() {
-    // Two oblique fracture faces and a short row of bevels catch the stars at the edges.
     const pts         =[], sides=7;
     const loops              =[[],[],[],[]];
     for(let i=0;i<sides;i++){
@@ -891,7 +862,6 @@ function texture(surface                   , color = true) {
   return t;
 }
 
-// Periodic noise makes adjoining faces share the same weathering at UV seams.
 const random = seededRandom(193477);
 const grain = Float32Array.from({ length: 256 * 256 }, () => random());
 function noise(x        , y        ) {
@@ -913,7 +883,6 @@ function paintedSurface(kind                                               ) {
     const fine=grain[(y&255)*256+(x&255)], n=noise(u*64,v*64), blot=noise(u*16,v*8);
     let red=0, green=0, blue=0, height=.5;
     if (kind==='roofSnow') {
-      // Wind scours the ridge and eaves, uncovering the staggered rows of slate.
       const drift=noise(u*19+v*.7,v*8), cracks=noise(u*65,v*29);
       const exposure=Math.min(1,Math.max(0,(.42-drift*.50-blot*.20-cracks*.22-fine*.08)*9));
       const edge=Math.min(1,exposure*(.6+Math.pow(Math.abs(v-.5)*2,.7)*.7));
@@ -1009,7 +978,6 @@ function makeNebulaSky() {
       c+=vec3(.008,.035,.047)*gas;
       c+=vec3(.012,.029,.034)*filament*belt*structure*lace;
       c+=vec3(.10,.067,.024)*pow(smoothstep(.53,.78,lace)*filament*belt,2.);
-      // Two cold molecular clouds catch starlight off-axis, leaving the optic in clear sky.
       float corners=smoothstep(.86,.994,max(dot(d,vec3(-.80,.24,-.55)),dot(d,vec3(.31,-.41,-.857))));
       float dustVeil=corners*(.18+.82*filament)*smoothstep(.39,.73,lace*.55+w*.45);
       c+=vec3(.054,.036,.016)*dustVeil;
@@ -1027,7 +995,6 @@ function makeNebulaSky() {
     const luminance=.21+1.25*Math.pow(rnd(),2);
     colors.push(col.r*luminance,col.g*luminance,col.b*luminance); sizes.push(.55+2.6*Math.pow(rnd(),6));
   }
-  // A sparse veil of amber grains is fixed in sky coordinates as the camera orbits.
   const mote=new T.Vector3(), tangent=new T.Vector3(), north=new T.Vector3();
   for(const center of [new T.Vector3(-.80,.24,-.55).normalize(),new T.Vector3(.31,-.41,-.857).normalize()]){
     tangent.set(-center.z,0,center.x).normalize();north.crossVectors(center,tangent);
@@ -1059,8 +1026,6 @@ const {boughs,windRose}=(()=>{
 const tau = Math.PI * 2;
 const treePosition      = [.06, 0, -2.05];
 
-// Paint a fir cutting at needle scale. Each shoot has its own midrib and opposed
-// needles; the texture is cut out on curved branchlets, including their undersides.
 function firCutting() {
   const canvas = document.createElement('canvas');
   canvas.width = 256; canvas.height = 384;
@@ -1097,7 +1062,6 @@ function firCutting() {
 function boughs() {
   const positions         =[], colors         =[], uv         =[], indices         =[];
   const random=seededRandom(721), tone=new T.Color();
-  // A folded strip follows each woody shoot. Three pairs of vertices preserve its droop and upturned growing tip.
   function twig(x       ,y       ,z       ,a       ,len       ,width       ,rise       ,roll       ,tint       ) {
     const start=positions.length/3, cx=Math.cos(a), cz=Math.sin(a);
     for(let k=0;k<3;k++){
@@ -1136,7 +1100,6 @@ function boughs() {
   return foliage;
 }
 
-// Each compass point is stamped in two triangular facets, with a different reflection on either side of the ridge.
 function windRose(radius       ) {
   const positions         =[];
   for(let i=0;i<8;i++){
@@ -1158,12 +1121,9 @@ function windRose(radius       ) {
 return {boughs,windRose};
 })();
 
-// ---- Muñequito, cabezota, ojitos y cuerpo chiquito, con tejido, pelo y tela de verdad. Mira hacia +z ----
-// Texturas dibujadas: tejido de punto, resorte del puño, hebras de pelo, mezclilla y poros
 function telasMunequito(){
   const lienzo=(w,h,f,color)=>{ const c=document.createElement('canvas'); c.width=w; c.height=h; f(c.getContext('2d'),w,h); const t=new T.CanvasTexture(c); t.wrapS=t.wrapT=T.RepeatWrapping; t.anisotropy=8; if(color) t.colorSpace=T.SRGBColorSpace; return t; };
   const azar=seededRandom(31);
-  // Una puntada en V por cuadro; se repite con las uv
   const punto=(fondo,hilo,luz)=>(g,w,h)=>{ g.fillStyle=fondo; g.fillRect(0,0,w,h);
     for(const y of [-h,0,h]) for(const q of [-1,1]){ g.save(); g.translate(w/2+q*w*.245,y+h/2); g.rotate(q*.50); const r=g.createRadialGradient(0,0,2,0,0,h*.62); r.addColorStop(0,luz); r.addColorStop(.65,hilo); r.addColorStop(1,fondo); g.fillStyle=r; g.beginPath(); g.ellipse(0,0,w*.215,h*.66,0,0,7); g.fill();
       g.strokeStyle=fondo; g.globalAlpha=.35; g.lineWidth=2; for(const k of [-.45,0,.45]){ g.beginPath(); g.moveTo(k*w*.2-w*.05,-h*.5); g.lineTo(k*w*.2+w*.05,h*.5); g.stroke(); } g.restore(); } };
@@ -1190,7 +1150,6 @@ function munequito(){
   }, partes={}; let grupo='cuerpo', centroSobre;
   Object.assign(mat,{papel:new T.MeshStandardMaterial({color:'#f6ecd6',roughness:.9,emissive:'#3a3020',emissiveIntensity:.25}),solapa:new T.MeshStandardMaterial({color:'#dfcfae',roughness:.9,emissive:'#3a3020',emissiveIntensity:.2}),sello:pbr('#b3262b',.4)});
   for(const k in mat) mat[k].vertexColors=true;
-  // Junta las costuras y pone las normales hacia afuera: así la luz queda pareja
   const pon=(g,color,{p=[0,0,0],r=[0,0,0],s=[1,1,1],uv=[1,1],voltea=false,sombra=null}={})=>{
     g=g.index?g.toNonIndexed():g; g.scale(...s); g.rotateX(r[0]); g.rotateY(r[1]); g.rotateZ(r[2]); g.translate(...p);
     const a=g.attributes.position, A=V(),B=V(),D=V(); let vol=0; const n=a.count;
@@ -1208,17 +1167,14 @@ function munequito(){
   const tubo=(pts,g,color,o={},n=40)=>pon(new T.TubeGeometry(curva(pts),n,g,10,false),color,o);
   const manga=(pts,r0,r1,color)=>{ const c=curva(pts), f=c.computeFrenetFrames(20); pon(superficie(20,22,(u,k)=>{ const i=Math.round(u*20), p=c.getPoint(u), r=(i===0||i===20)?0:r0+(r1-r0)*u, a=k*TAU; p.addScaledVector(f.normals[i],Math.cos(a)*r).addScaledVector(f.binormals[i],Math.sin(a)*r); return [p.x,p.y,p.z]; }),color,{uv:[13,11],voltea:true,sombra:(x,y,z)=>1-.40*T.MathUtils.smoothstep(y,.88,1.02)*(1-T.MathUtils.smoothstep(Math.abs(x),.30,.45))}); };
 
-  // Piernas y tenis
   for(const q of [-1,1]){
     pon(new T.CylinderGeometry(.112,.104,.46,24),'pantalon',{p:[q*.128,.37,0],uv:[5,4],sombra:(x,y)=>1-.65*T.MathUtils.smoothstep(y,.38,.50)});
     bolita('tenis',[q*.150,.135,.055],[.125,.100,.185]); bolita('suela',[q*.150,.115,.165],[.098,.075,.095]);
     pon(new RoundedBoxGeometry(.265,.07,.40,4,.034),'suela',{p:[q*.150,.045,.060]});
   }
-  // Suéter en forma de campana
   pon(superficie(48,24,(u,v)=>{ const a=u*TAU, y=.50+.58*v, r=v===0||v===1?0:.285+.028*Math.sin(Math.PI*v*.9)-.115*Math.pow(v,3)+.004*Math.cos(a*30); return [Math.sin(a)*r,y,Math.cos(a)*r*.80]; }),'sueter',{uv:[34,13],sombra:(x,y)=>1-.62*T.MathUtils.smoothstep(y,.86,1.05)});
   pon(new T.TorusGeometry(.268,.036,12,48),'borde',{r:[Math.PI/2,0,0],s:[1,.80,1],p:[0,.515,0],uv:[46,1]});
   pon(new T.TorusGeometry(.150,.040,12,40),'borde',{r:[Math.PI/2,0,0],s:[1,.90,1],p:[0,1.055,.01],uv:[26,1],sombra:()=>.5});
-  // Un brazo abajo y el otro saludando
   const puno=(p,hacia)=>pon(new T.TorusGeometry(.082,.030,12,30).applyQuaternion(new T.Quaternion().setFromUnitVectors(V(0,0,1),V(...hacia).normalize())),'borde',{p,uv:[16,1]});
   bolita('piel',[-.440,.590,.09],[.080,.092,.078]); bolita('piel',[-.385,.615,.145],[.030,.048,.032],{r:[0,0,-.3]}); manga([[-.15,.99,.01],[-.31,.88,.03],[-.415,.68,.075]],.098,.102,'sueter'); puno([-.415,.680,.075],[-.09,-.22,.05]);
   grupo='brazo'; manga([[.15,.97,.02],[.37,.85,.10],[.55,.96,.20]],.098,.102,'sueter'); puno([.550,.960,.200],[.16,.17,.10]);
@@ -1226,14 +1182,12 @@ function munequito(){
   { const o=[.622,1.045,.245], giro=-.42, en=(x,y,z=0)=>[o[0]+x*Math.cos(giro)-y*Math.sin(giro),o[1]+x*Math.sin(giro)+y*Math.cos(giro),o[2]+z];
     bolita('piel',en(0,0),[.090,.092,.060],{r:[0,0,giro]}); bolita('piel',en(-.090,.005,.015),[.031,.056,.034],{r:[0,0,giro+.75]});
     for(let i=0;i<4;i++){ const a=(-26+i*17.5)*R; pon(new T.CapsuleGeometry(.0300,.050,10,18),'piel',{r:[0,0,giro-a],p:en(Math.sin(a)*.112,Math.cos(a)*(i===0||i===3?.092:.104))}); }
-    // El sobre con la carta, delante de la palma, y el pulgar que lo sujeta
     const c=centroSobre=en(.040,.080,.080), g2=giro+.14, solapa=new T.Shape([new T.Vector2(-.182,.127),new T.Vector2(.182,.127),new T.Vector2(0,-.012)]);
     pon(new RoundedBoxGeometry(.372,.262,.018,2,.008),'papel',{r:[0,0,g2],p:c});
     pon(new T.ExtrudeGeometry(solapa,{depth:.006,bevelEnabled:false}),'solapa',{r:[0,0,g2],p:[c[0],c[1],c[2]+.008]});
     bolita('sello',[c[0]+.012*Math.sin(g2),c[1]-.012*Math.cos(g2),c[2]+.016],[.036,.036,.012]);
     bolita('piel',en(-.070,-.012,.104),[.030,.054,.026],{r:[0,0,giro+.80]}); }
 
-  // Cabezota ovalada
   grupo='cabeza';
   const C=[0,1.590,0], RX=.590, RY=.535, RZ=.530;
   const forma=(x,y,z,f=1)=>{ const k=Math.pow(Math.max(1e-4,Math.hypot(x,z)),-.22)*(1+.03*Math.exp(-(((y+.30)/.35)**2))); return [C[0]+x*k*RX*f,C[1]+y*RY*f,C[2]+z*k*RZ*f]; };
@@ -1244,31 +1198,25 @@ function munequito(){
     const X=(x-C[0])/RX, Y=(y-C[1])/RY, Z=(z-C[2])/RZ, a=Math.atan2(X,Z)/R, e=Math.asin(Math.max(-1,Math.min(1,Y)))/R, d=Math.max(0,orilla(a)-e);
     return (1-.62*Math.exp(-d/7.5))*(1-.30*T.MathUtils.smoothstep(-e,38,75)); }});
   for(const q of [-1,1]){ bolita('piel',[q*.612,1.475,.02],[.066,.100,.075]); pon(new T.TorusGeometry(.054,.012,12,34),'plata',{r:[0,q*.75,0],p:[q*.655,1.345,.065]}); }
-  // Pelo: una sola masa con la raya en medio y picos abajo
-  // Surcos entre mechón y mechón: van de pico a pico
   const valles=[0,22,52,70,87,97,113,134,158,180], surco=b=>{ const i=Math.max(1,valles.findIndex(v=>v>=b)); return .5+i+(b-valles[i-1])/(valles[i]-valles[i-1]); };
   pon(superficie(360,40,(u,v)=>{
     const a=u*360-180, fin=orilla(a), w=Math.min(1,v/.86), e=90-(90-fin)*w, b=Math.abs(a);
-    // Más volumen arriba y a los lados; se hunde en la raya. El último tramo se mete hacia la cabeza.
     const raya=Math.exp(-(((Math.sin(a*R)*Math.cos(e*R))/.055)**2))*(e>30&&b<110?1:0);
     const f=1.17+.045*Math.sin(Math.PI*w)-.055*raya+(.045*Math.abs(Math.cos(surco(b)*Math.PI))**.7-.030)*w;
     return dir(a,v>.86?fin+(v-.86)/.14*10:e,v>.86?f-(f-.97)*(v-.86)/.14:f);
   }),'pelo',{uv:[3,1],sombra:(x,y)=>.60+.40*T.MathUtils.smoothstep(y,1.30,1.80)});
-  // Mechones que se salen: picos a los lados, uno en la frente y un pelito arriba
   const centro=V(...C);
   const mechon=(pts,ancho,grueso)=>{ const c=curva(pts); pon(superficie(26,14,(u,k)=>{
     const p=c.getPoint(u), t=c.getTangent(u), n=p.clone().sub(centro).normalize(); n.addScaledVector(t,-n.dot(t)).normalize();
     const b=t.clone().cross(n), f=u===0?0:(.6+.4*Math.min(1,u*2.5))*Math.pow(Math.max(0,1-Math.pow(u,2.2)),.9), a=k*TAU; p.addScaledVector(b,Math.cos(a)*ancho*f).addScaledVector(n,Math.sin(a)*grueso*f); return [p.x,p.y,p.z]; }),'pelo',{uv:[.35,1],voltea:true}); };
   mechon([dir(4,62,1.12),dir(8,46,1.24),dir(14,28,1.27),dir(14,9,1.24)],.050,.034);
   mechon([dir(-6,60,1.12),dir(-13,48,1.23),dir(-19,36,1.25),dir(-20,25,1.20)],.040,.030);
-  // Cara: cada ojo, cada ceja y cada boca va en su grupo para poder moverlos
   const ojos={}, cejas={};
   for(const q of [-1,1]){
     const o=dir(q*23,-9); ojos[q]=o; grupo='ojo'+q;
     bolita('ojo',[o[0],o[1],o[2]-.004],[.068,.084,.036],{}); bolita('brillo',[o[0]-.020,o[1]+.032,o[2]+.027],[.020,.023,.008]); bolita('brillo',[o[0]+.020,o[1]-.028,o[2]+.025],[.008,.009,.004]);
     cejas[q]=dir(q*23.5,17,1.016); grupo='ceja'+q;
     tubo([dir(q*13,15,1.012),dir(q*20,18.2,1.018),dir(q*27,18.2,1.018),dir(q*34,14.5,1.010)],.020,'tinta',{},24); for(const [a,e,f] of [[13,15,1.012],[34,14.5,1.010]]) bolita('tinta',dir(q*a,e,f),[.020,.020,.020]);
-    // Ojo apretado, con la punta hacia la nariz
     grupo='aprieta'; const v=[dir(q*32,-2.5,1.03),dir(q*15.5,-9,1.035),dir(q*32,-15.5,1.03)];
     for(const k of [0,1]) tubo([v[k],v[k+1]],.019,'tinta',{},6); for(const w of v) bolita('tinta',w,[.019,.019,.019]);
   }
@@ -1280,7 +1228,6 @@ function munequito(){
   grupo='habla'; { const b=dir(0,-33.5,.985); bolita('boca',b,[.062,.050,.040]); bolita('lengua',[b[0],b[1]-.022,b[2]+.006],[.040,.024,.034]); }
   grupo='cabeza';
 
-  // Lentes redondos y claros
   for(const q of [-1,1]){
     const P=t=>{ const u=Math.cos(t)*.182, v=Math.sin(t)*.182; return [q*.232+u*Math.cos(q*.34),1.500+v,.622-u*Math.sin(q*.34)]; };
     pon(new T.TubeGeometry(curva(Array.from({length:32},(_,i)=>P(i/32*TAU)),true),80,.0145,12,true),'aro');
@@ -1288,31 +1235,23 @@ function munequito(){
   }
   tubo([[-.058,1.522,.682],[0,1.540,.697],[.058,1.522,.682]],.0135,'aro',16);
 
-  // Cada grupo gira o se estira alrededor de su pivote
   const pivotes={cuerpo:[0,0,0],cabeza:[0,1.08,0],brazo:[.15,.97,.02],mano:[.575,.985,.215]}, padres={cabeza:'cuerpo',brazo:'cuerpo',mano:'brazo',sonrisa:'cabeza',mueca:'cabeza',habla:'cabeza',aprieta:'cabeza'}, N={};
   for(const q of [-1,1]){ pivotes['ojo'+q]=ojos[q]; pivotes['ceja'+q]=cejas[q]; padres['ojo'+q]=padres['ceja'+q]='cabeza'; }
   const pivote=k=>pivotes[k]??pivote(padres[k]);
   const nodo=k=>{ if(!N[k]){ const n=N[k]=new T.Group(), pa=padres[k]; if(pa){ const a=pivote(k), b=pivote(pa); n.position.set(a[0]-b[0],a[1]-b[1],a[2]-b[2]); nodo(pa).add(n); } else G.add(n); } return N[k]; };
   const cuelga=(k,m)=>{ const a=pivote(k); m.position.set(-a[0],-a[1],-a[2]); nodo(k).add(m); };
   for(const k in partes){ const [g,color]=k.split('|'); cuelga(g,new T.Mesh(mergeGeometries(partes[k]),mat[color])); }
-  // Chapitas
   { const c=document.createElement('canvas'); c.width=c.height=128; const g=c.getContext('2d'), r=g.createRadialGradient(64,64,0,64,64,64); r.addColorStop(0,'rgba(200,70,52,.30)'); r.addColorStop(1,'rgba(226,84,62,0)'); g.fillStyle=r; g.fillRect(0,0,128,128); const t=new T.CanvasTexture(c); t.colorSpace=T.SRGBColorSpace;
     for(const q of [-1,1]) cuelga('cabeza',new T.Mesh(superficie(12,12,(u,v)=>dir(q*38+(u-.5)*20,-29+(v-.5)*18,1.006)),new T.MeshBasicMaterial({map:t,transparent:true,depthWrite:false,side:T.DoubleSide}))); }
-  // Sombra en la nieve
   { const c=document.createElement('canvas'); c.width=c.height=128; const g=c.getContext('2d'), r=g.createRadialGradient(64,64,8,64,64,64); r.addColorStop(0,'rgba(18,24,34,.6)'); r.addColorStop(1,'rgba(18,24,34,0)'); g.fillStyle=r; g.fillRect(0,0,128,128);
     const s=new T.Mesh(new T.PlaneGeometry(1.3,1),new T.MeshBasicMaterial({map:new T.CanvasTexture(c),transparent:true,depthWrite:false})); s.position.set(0,.03,.03); s.rotation.x=-Math.PI/2; G.add(s); }
-  // Zona invisible para atinarle con el dedo
   const zona=new T.Mesh(new T.CapsuleGeometry(.80,1.0,4,12),new T.MeshBasicMaterial({visible:false})); zona.position.y=1.25; G.add(zona);
 
-  // ---- Vida: respira, se mece, saluda, parpadea, habla y se queja si lo apachurran ----
   let t=0, parpadeo=2, cerrado=0, ap=-1, habla=0, miraA=0, miraT=-1, miraDura=0, magT=-1, magDura=0;
   const suave=(x,a,b)=>T.MathUtils.smoothstep(x,a,b);
-  // Punto del sobre, para saber si le tocan la mano
   const sobre=new T.Object3D(); { const a=pivote('mano'); sobre.position.set(centroSobre[0]-a[0],centroSobre[1]-a[1],centroSobre[2]-a[2]); nodo('mano').add(sobre); }
   G.userData={ zona, sobre, habla(seg){ habla=seg; }, toca(){ ap=0; },
-    // Voltea solo la cabeza hacia un lado (ángulo respecto a su frente) durante unos segundos
     mira(angulo,dura){ miraA=T.MathUtils.clamp(angulo,-1.2,1.2); miraT=0; miraDura=dura; },
-    // Mueve la mano como haciendo magia durante unos segundos
     magia(dura){ magT=0; magDura=dura; },
     anima(dt,quieto){
       t+=dt; const m=quieto?0:1, resp=Math.sin(t*2.1)*m;
@@ -1323,10 +1262,8 @@ function munequito(){
       sy+=.05*mg*Math.abs(Math.sin(t*9));
       N.cuerpo.scale.set(sx,sy,sx);
       N.cabeza.rotation.set(.03*Math.sin(t*1.3+1)*m+.10*enojo,giroY*(1-ver)+miraA*ver,.045*Math.sin(t*.9)*m);
-      // Saluda por ratitos
       const saludo=Math.max(m*suave(Math.sin(t*.9),.15,.6)*(1-enojo)*(1-ver),mg);
       N.mano.rotation.z=.42*Math.sin(t*7.5)*saludo; N.brazo.rotation.z=.07*Math.sin(t*7.5-.6)*saludo-.45*enojo+.30*mg; N.brazo.rotation.x=.25*enojo;
-      // Parpadeo
       parpadeo-=dt; if(parpadeo<0){ parpadeo=2.2+3*Math.random(); cerrado=.16; } cerrado=Math.max(0,cerrado-dt);
       const abre=enojo>.5?0:1-Math.sin(Math.PI*Math.min(1,cerrado/.16))*.92, hablando=habla>0&&enojo<.5; if(habla>0) habla-=dt;
       const abierta=hablando&&Math.sin(t*19)>-.25;
@@ -1341,7 +1278,6 @@ function munequito(){
   return G;
 }
 
-// ---- Escena de la isla ----
 const lienzo=document.getElementById('lienzo3d');
 const render=new T.WebGLRenderer({canvas:lienzo,antialias:false,powerPreference:'high-performance'});
 render.toneMapping=T.ACESFilmicToneMapping; render.toneMappingExposure=1.08;
@@ -1358,7 +1294,6 @@ const mat=islandFinishes(), tierra=snowyIsland(mat), cielo=makeNebulaSky();
 const barrido=new T.Object3D(), brillo=new T.Color(0,0,0), anillo=meteorBelt(barrido.matrixWorld,brillo);
 mundo.add(tierra.group,cielo.sky,anillo.ring,barrido);
 
-// Halo suave para focos y estrella.
 function dibujoHalo(rayos){
   const c=document.createElement('canvas'); c.width=c.height=256; const g=c.getContext('2d');
   const r=g.createRadialGradient(128,128,0,128,128,128);
@@ -1372,12 +1307,10 @@ function dibujoHalo(rayos){
 const halo=dibujoHalo(false);
 const spriteHalo=(t,escala,op,color='#ffffff')=>{ const s=new T.Sprite(new T.SpriteMaterial({map:t,color,opacity:op,transparent:true,depthWrite:false,blending:T.AdditiveBlending})); s.scale.setScalar(escala); return s; };
 
-// ---- Árbol ----
 const ESC=3.75, arbol=new T.Group(); arbol.scale.setScalar(ESC); arbol.position.y=.02; mundo.add(arbol);
 const rnd=seededRandom(20261224), TAU=Math.PI*2;
 const ramas=boughs(); ramas.material.color.set('#b9e8cf'); ramas.scale.set(.86,1,.86); ramas.material.emissiveIntensity=.55; arbol.add(ramas);
 const oro=pbr('#d9a24c',.24,.85), vino=pbr('#b3262b',.22,.45), crema=pbr('#efe3cb',.3,.35), madera=pbr('#5b3d28',.9);
-// Reflejo para las esferas: un cuarto oscuro lleno de foquitos cálidos.
 const reflejo=(()=>{
   const e=new T.Scene(), a=seededRandom(77), g=new T.SphereGeometry(1,8,6);
   e.add(new T.Mesh(new T.SphereGeometry(30,24,16),new T.MeshBasicMaterial({color:'#0b0f0e',side:T.BackSide})));
@@ -1385,7 +1318,6 @@ const reflejo=(()=>{
   const suave=new T.Mesh(new T.SphereGeometry(4,16,12),new T.MeshBasicMaterial({color:new T.Color('#ffe9cf').multiplyScalar(1.1)})); suave.position.set(-9,13,12); e.add(suave);
   const pm=new T.PMREMGenerator(render), t=pm.fromScene(e,.008,.1,60).texture; pm.dispose(); return t;
 })();
-// Diamantina: puntitos claros y oscuros sobre el rojo
 const diamantina=(()=>{ const c=document.createElement('canvas'); c.width=c.height=256; const g=c.getContext('2d'), a=seededRandom(5); g.fillStyle='#7a0a12'; g.fillRect(0,0,256,256);
   for(let i=0;i<9000;i++){ const k=a(); g.fillStyle=k<.45?'#4c050b':k<.86?'#a81722':k<.97?'#d8434b':'#ffd2c4'; g.fillRect(a()*256,a()*256,1.6,1.6); }
   const t=new T.CanvasTexture(c); t.colorSpace=T.SRGBColorSpace; t.wrapS=t.wrapT=T.RepeatWrapping; t.repeat.set(2,1); return t; })();
@@ -1396,10 +1328,8 @@ const terciopelo=new T.MeshPhysicalMaterial({color:'#4c050b',roughness:.95,sheen
 const FRENTE=.30, alcance=t=>t>=1?.03:.86*(.90*(1-Math.max(0,t))**.82+.025), radio=y=>alcance((y-.39)/2.02);
 const sobreArbol=(a,y,fuera=0)=>{const q=radio(y)+fuera;return [Math.sin(a)*q,y,Math.cos(a)*q];};
 const adornos=new Workshop();
-// Base de patas de metal, como la del árbol real
 adornos.drum('tubo',hierro,[0,.28,0],.018,.018,.56,[0,0,0],8);
 for(let i=0;i<4;i++){const a=FRENTE+.5+i*TAU/4;adornos.rod('pata',hierro,[0,.17,0],[Math.sin(a)*.27,.012,Math.cos(a)*.27],.011,6);}
-// Racimos de esferas: siguen la diagonal de la foto, con huecos y tamaños mezclados
 const acabados=[espejo,satin,espejo,brillitos,vinoB,espejo,satin,brillitos];
 const todas=[], libre=(c,g)=>!todas.some(o=>Math.hypot(o.c[0]-c[0],o.c[1]-c[1],o.c[2]-c[2])<(o.g+g)*.96);
 const esferaEn=(a,y,g,fuera,m)=>{ const c=sobreArbol(a,y,fuera); if(!libre(c,g)) return; todas.push({c,g}); adornos.oval('esfera',m,c,[g,g,g],[rnd()*3,rnd()*3,0],22);
@@ -1409,24 +1339,20 @@ for(const [a,y,k,n] of [[-.62,1.93,.80,4],[-.28,1.66,1.0,6],[.16,1.47,.95,5],[.5
   const puestas=[], R0=Math.max(.2,radio(y));
   for(let i=0;i<n;i++){
     const g=k*(i===0?.088:i<3?.058+.014*rnd():.034+.014*rnd()); let mejor=null;
-    // Cada una se arrima al racimo sin encimarse
     for(let q=0;q<60;q++){ const b=rnd()*TAU, d=i?.02+rnd()*.17*k:0, u=Math.cos(b)*d*1.25, v=Math.sin(b)*d-(i?.012:0);
       const choque=!libre(sobreArbol(FRENTE+a+u/R0,y+v,-.045+g*.55),g); if(!choque&&(!mejor||d<mejor.d)) mejor={u,v,g,d}; }
     if(!mejor) continue; puestas.push(mejor);
     esferaEn(FRENTE+a+mejor.u/R0,y+mejor.v,g,-.045+g*.55,acabados[turno++%acabados.length]);
   }
 }
-// Unas cuantas sueltas y chicas, medio escondidas
 for(let i=0;i<26;i++){ const y=.48+1.5*Math.pow(rnd(),1.2), a=i*2.39996+rnd(); esferaEn(a,y,.022+.020*rnd(),-.03,acabados[turno++%acabados.length]); }
 for(const [a,y,m,g] of [[1.12,.93,plata,.05],[.02,1.22,oro,.032],[-2.2,1.35,plata,.042],[2.6,.8,oro,.035]]) esferaEn(FRENTE+a,y,g,0,m);
-// Ramitas de frutos rojos
 for(const [a,y,L] of [[.95,1.86,.27],[.62,1.34,.24],[-.92,1.30,.22],[-.7,.92,.18],[2.4,1.5,.25],[-2.5,1.0,.25]]){
   const o=sobreArbol(FRENTE+a,y,-.02), d=[Math.sin(FRENTE+a),.62,Math.cos(FRENTE+a)], lat=[Math.cos(FRENTE+a),0,-Math.sin(FRENTE+a)];
   const en=(f,l=0,h=0)=>[o[0]+d[0]*L*f+lat[0]*l,o[1]+d[1]*L*f+h,o[2]+d[2]*L*f+lat[2]*l];
   adornos.rod('tallo',madera,o,en(1),.004,5);
   for(let k=0;k<20;k++){const f=.25+.75*(k/19), l=(rnd()-.5)*.085, h=(rnd()-.5)*.07; adornos.oval('fruto',rojo,en(f,l,h),[.0155,.0155,.0155],[0,0,0],8);}
 }
-// Moñitos delgados
 for(const [a,y] of [[-.42,1.86],[.16,1.98],[-.38,1.12],[.14,.90],[.5,1.62],[2.0,1.3],[-1.9,1.55],[3.2,.95]]){
   const A=FRENTE+a, c=sobreArbol(A,y,.055), en=(l,h)=>[c[0]+Math.cos(A)*l,c[1]+h,c[2]-Math.sin(A)*l];
   const tubo=(pts,cerrado)=>adornos.part('cinta',new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(([l,h,f=0])=>new T.Vector3(...en(l,h)).add(new T.Vector3(Math.sin(A)*f,0,Math.cos(A)*f))),cerrado,'catmullrom',.6),cerrado?22:12,.0062,6,cerrado),mateRojo,[0,0,0]);
@@ -1434,21 +1360,18 @@ for(const [a,y] of [[-.42,1.86],[.16,1.98],[-.38,1.12],[.14,.90],[.5,1.62],[2.0,
   adornos.oval('nudito',mateRojo,c,[.012,.014,.013],[0,0,0],8);
 }
 arbol.add(adornos.build('adornos'));
-// Esferas sueltas, piezas aparte: son las que se caen cuando menean el árbol y luego vuelven a salir en su lugar
 const sueltas=[[-.45,1.55,.075],[.35,1.78,.060],[.05,1.05,.085],[-.85,1.25,.070],[.80,.86,.080],[-.30,.72,.075],[.50,1.38,.065],[1.05,1.45,.060],[-.05,1.90,.055]].map(([a,y,g],i)=>{
   const c=sobreArbol(FRENTE+a,y,g*.6), m=new T.Mesh(new T.SphereGeometry(1,22,16),[espejo,satin,brillitos,vinoB][i%4]);
   m.scale.setScalar(g); m.position.set(...c); arbol.add(m);
   return {m,c,g,a:FRENTE+a,v:[0,0,0],t:-1,espera:0};
 });
 
-// Malla de una superficie paramétrica f(u,v) -> [x,y,z]
 function superficie(nu,nv,f){
   const p=[],uv=[],ix=[];
   for(let i=0;i<=nu;i++)for(let j=0;j<=nv;j++){p.push(...f(i/nu,j/nv));uv.push(i/nu,j/nv);}
   for(let i=0;i<nu;i++)for(let j=0;j<nv;j++){const a=i*(nv+1)+j,b=a+nv+1;ix.push(a,b,a+1,b,b+1,a+1);}
   const g=new T.BufferGeometry();g.setIndex(ix);g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));g.computeVertexNormals();return g;
 }
-// Moño gigante: dos cojines inflados que nacen fruncidos en el nudo
 const mono=new T.Group(); mono.position.set(Math.sin(FRENTE)*.05,2.56,Math.cos(FRENTE)*.05); mono.rotation.set(-.05,FRENTE,.10); mono.scale.setScalar(1.12); arbol.add(mono); const lazos=[];
 for(const q of [-1,1]){
   const g=superficie(40,56,(u,k)=>{
@@ -1462,14 +1385,17 @@ for(const q of [-1,1]){
   const m=new T.Mesh(g,terciopelo); m.rotation.z=q>0?.10:.16; mono.add(m); lazos.push(m);
 }
 { const nudo=new T.Mesh(superficie(24,24,(u,k)=>{const a=u*Math.PI,b=k*TAU,s=Math.pow(Math.sin(a),.6);return [.072*s*Math.cos(b),.105*Math.cos(a),(.098+.006*Math.sin(b*7))*s*Math.sin(b)];}),terciopelo); mono.add(nudo); }
-// Listones largos que caen por los dos lados
-for(const [q,fin,abre] of [[-1,.17,1.02],[1,.60,.86]]){
-  const g=superficie(90,8,(u,k)=>{
-    const y=2.50+(fin-2.50)*u, A=FRENTE+q*(.30+abre*Math.pow(u,.85)*.92)+.05*Math.sin(u*9+q), w=(k-.5)*(.125+.035*u), corte=u>.985?(k-.5)*.07*q:0;
-    const R=Math.max(radio(y+.02),.06)+.075+.018*Math.sin(u*17+q)+.010*Math.cos((k-.5)*6);
-    return [Math.sin(A)*R+Math.cos(A)*w, y+corte+w*q*.32, Math.cos(A)*R-Math.sin(A)*w];
-  });
-  arbol.add(new T.Mesh(g,terciopelo));
+const PISO=.035, liston=(q,fin,abre,d)=>(u,k)=>{
+  const y0=2.50+(fin-2.50)*u-d, e=Math.max(0,PISO-y0), y=Math.max(PISO,y0), enPiso=T.MathUtils.smoothstep(e,0,.06);
+  const A=FRENTE+q*(.30+abre*Math.pow(u,.85)*.92)+.05*Math.sin(u*9+q)+.16*enPiso*Math.sin(e*11+q*2), w=(k-.5)*(.125+.035*u), corte=u>.985?(k-.5)*.07*q:0;
+  const R=Math.max(radio(y+.02),.06)+.075+.018*Math.sin(u*17+q)+.010*Math.cos((k-.5)*6)+enPiso*(.05+.16*(1-Math.exp(-2.2*e))+.03*Math.sin(e*19));
+  return [Math.sin(A)*R+Math.cos(A)*w, y+(corte+w*q*.32)*(1-enPiso)+enPiso*(.012+.014*Math.sin(e*27+q)), Math.cos(A)*R-Math.sin(A)*w];
+};
+const listones=[[-1,.17,1.02],[1,.60,.86]].map(([q,fin,abre])=>{ const g=superficie(90,8,liston(q,fin,abre,0)), m=new T.Mesh(g,terciopelo); m.frustumCulled=false; arbol.add(m); return {g,q,fin,abre}; });
+function deslizaListones(d){
+  for(const l of listones){ const f=liston(l.q,l.fin,l.abre,d), a=l.g.attributes.position; let n=0;
+    for(let i=0;i<=90;i++)for(let j=0;j<=8;j++){ const v=f(i/90,j/8); a.setXYZ(n++,v[0],v[1],v[2]); }
+    a.needsUpdate=true; l.g.computeVertexNormals(); }
 }
 
 const N=230, focoGeo=new T.SphereGeometry(.0135,7,5), focos=new T.InstancedMesh(focoGeo,new T.MeshBasicMaterial({toneMapped:true}),N);
@@ -1495,14 +1421,11 @@ const halos=new T.Points(haloGeo,new T.ShaderMaterial({transparent:true,depthWri
 arbol.add(halos);
 const luces=[[.3,3.1,5.6,3.6],[-2.7,3.4,2.4,2.4],[1.2,6.0,2.2,1.8]].map(([x,y,z,k])=>{const l=new T.PointLight('#ffcf94',0,9,1.7);l.position.set(x,y,z);l.userData.k=k*3.1;mundo.add(l);return l;});
 
-// Luz que enciende el moño al final
 const rayos=spriteHalo(halo,9,0,'#ffcf90'); rayos.position.set(-.3,2.56*ESC,-1.2); mundo.add(rayos);
 const luzMono=new T.PointLight('#ffdcae',0,12,1.5); luzMono.position.set(2.2,2.75*ESC,4.6); mundo.add(luzMono);
 const luzMono2=new T.PointLight('#ffb27a',0,8,1.5); luzMono2.position.set(-1.6,2.15*ESC,2.4); mundo.add(luzMono2);
 
-// ---- Bolsas, muñequito, muñeco de nieve y faroles ----
 const w=new Workshop();
-// Bolsa de papel abierta, con fuelle a los lados, papel de seda, asas y un moñito al frente
 const bolsa=(x,z,ancho,alto,prof,giro,color,seda,liston)=>{
   const b=new T.Group(); b.position.set(x,.02,z); b.rotation.y=giro; mundo.add(b);
   const papel=pbr(color,.55), hoja=pbr(seda,.8); papel.side=hoja.side=T.DoubleSide; hoja.flatShading=true;
@@ -1515,7 +1438,6 @@ const bolsa=(x,z,ancho,alto,prof,giro,color,seda,liston)=>{
     pon(new T.TubeGeometry(asa,30,.022,8),liston);
   }
   pon(superficie(1,1,(u,v)=>[(u-.5)*ancho,.01,(v-.5)*prof]),papel);
-  // Papel de seda: tres hojas arrugadas que asoman en picos
   for(let k=0;k<3;k++) pon(superficie(22,3,(u,v)=>{ const a=u*TAU+k*.7, r=(.50+.38*v)*(1-.16*k), pico=(Math.round(u*22)%2?.30:.10)+.09*Math.sin(a*3+k*2);
     return [Math.cos(a)*A*r*.95,alto*.86+v*ancho*(pico+.07*k),Math.sin(a)*D*r*.92]; }),hoja);
   const m=[0,alto*.60,D+.03];
@@ -1531,8 +1453,7 @@ const bolsas=[bolsa(-.85,3.15,1.15,1.45,.62,.12,'#1f6a52','#efe3cb',oro),bolsa(2
 
 const nieve=pbr('#eaf2f3',.85), carbon=pbr('#1d2022',.6), zanahoria=pbr('#d9702a',.6);
 let nevado, brazoNieve; const NEV={x:4.05,z:1.95,giro:.35};
-{ // Muñeco de nieve, de cara a la cámara. Va en su propia pieza para que pueda brincar
-  // Se arma en su propio centro para que pueda voltear; al final se pone en su lugar
+{
   const w=new Workshop(), g=0, P=(u,v,d)=>[u,v,d];
   w.oval('base',nieve,P(0,.50,0),[.66,.60,.66],[0,0,0],22); w.oval('torso',nieve,P(0,1.27,0),[.47,.45,.47],[0,0,0],20); w.oval('cabeza',nieve,P(0,1.88,0),[.34,.33,.34],[0,0,0],18);
   w.drum('ala',carbon,P(0,2.13,0),.42,.42,.05,[0,g,0],24); w.drum('copa',carbon,P(0,2.36,0),.27,.29,.44,[0,g,0],24); w.drum('cinta',vino,P(0,2.20,0),.297,.30,.10,[0,g,0],24);
@@ -1542,7 +1463,6 @@ let nevado, brazoNieve; const NEV={x:4.05,z:1.95,giro:.35};
   for(const v of [1.12,1.30,1.47]) w.oval('botón',carbon,P(0,v,.455-(v-1.27)**2),[.04,.04,.03],[0,0,0],8);
   w.ring('bufanda',vino,P(0,1.62,0),.31,.085,[Math.PI/2,0,0],24); w.box('punta',vino,P(.2,1.40,.40),[.17,.42,.07],[-.12,g,.12],.02);
   w.rod('brazo',madera,P(-.42,1.35,0),P(-1.0,1.72,.1),.05,6); w.oval('guante',vino,P(-1.03,1.74,.1),[.13,.12,.11],[0,0,0],10);
-  // El otro brazo va aparte, colgado del hombro, para que pueda aventar la bola
   const wb=new Workshop(); wb.rod('brazo',madera,[0,0,0],[.58,.37,.1],.05,6); wb.oval('guante',vino,[.61,.39,.1],[.13,.12,.11],[0,0,0],10);
   brazoNieve=new T.Group(); brazoNieve.position.set(.42,1.35,0); brazoNieve.add(wb.build('brazo que avienta'));
   nevado=new T.Group(); nevado.rotation.order='YXZ'; nevado.add(w.build('muñeco de nieve'),brazoNieve);
@@ -1557,7 +1477,6 @@ const faroles=[[-4.75,2.3],[4.95,-.6],[-3.6,-2.5]].map(([x,z],i)=>{
 });
 mundo.add(w.build('faroles'));
 
-// ---- Cosas que hacen algo al tocarlas: cada una tiene una zona invisible para atinarle y un reloj de su brinco ----
 const zonaDe=(g,x,y,z)=>{ const m=new T.Mesh(g,new T.MeshBasicMaterial({visible:false})); m.position.set(x,y,z); mundo.add(m); return m; };
 const cosas=[
   {n:'moño',zona:zonaDe(new T.SphereGeometry(2.1,12,8),0,2.56*ESC,.2),t:-1,turno:0},
@@ -1568,7 +1487,6 @@ const cosas=[
 ];
 let chispa=0;
 const suave=T.MathUtils.smoothstep;
-// Las esferas sueltas caen, rebotan en la nieve, se desvanecen y al rato vuelven a crecer donde estaban. Todo en medidas del árbol
 function tirarEsferas(){ sueltas.forEach((e,i)=>{ if(e.t>=0) return; e.t=0; e.espera=.05+i*.07+Math.random()*.1; e.m.position.set(...e.c); const f=.16+.22*Math.random(); e.v=[Math.sin(e.a)*f,.25+.2*Math.random(),Math.cos(e.a)*f]; }); }
 function animaSueltas(dt){
   for(const e of sueltas){
@@ -1583,33 +1501,25 @@ function animaSueltas(dt){
     else { const u=Math.min(1,(t-3.3)/.7), c1=1.70158, c3=c1+1; e.m.scale.setScalar(Math.max(.0001,e.g*(1+c3*Math.pow(u-1,3)+c1*Math.pow(u-1,2)))); if(u>=1){ e.t=-1; e.m.scale.setScalar(e.g); } }
   }
 }
-// El mono de nieve voltea a ver al muñequito, le avienta una bola de nieve, se ríe a brincos y regresa a su lugar
 const bolaNieve=new T.Mesh(new T.SphereGeometry(.17,14,10),nieve); bolaNieve.visible=false; mundo.add(bolaNieve);
 const enMedio=(t,a,b,c,d)=>suave(t,a,b)*(1-suave(t,c,d)), puntaBrazo=new T.Vector3();
 function animaNevado(c,fin){
   const t=c.t, mu=monito.position, hacia=Math.atan2(mu.x-NEV.x,mu.z-NEV.z)-NEV.giro;
   if(fin){ nevado.rotation.set(0,NEV.giro,0); nevado.position.y=0; nevado.scale.set(1,1,1); brazoNieve.rotation.set(0,0,0); bolaNieve.visible=false; return; }
-  // Risa del final: brinquitos que se van apagando
   const risa=t>2.55?enMedio(t,2.55,2.7,3.9,4.4):0, tr=t-2.55;
-  // Se agacha tantito antes de brincar, y al tomar vuelo para aventar se echa para atrás y luego se va de frente
   const agacha=enMedio(t,0,.10,.14,.24)+.6*enMedio(t,1.0,1.4,1.58,1.68), salto=t>.14&&t<.66?Math.sin(Math.PI*(t-.14)/.52):0;
   const brinco=.42*salto+.26*risa*Math.abs(Math.sin(tr*7.5)), alto=1-.11*agacha+.08*salto+.06*risa*Math.sin(tr*15);
   nevado.position.y=Math.max(0,brinco); nevado.scale.set(1-(alto-1)*.6,alto,1-(alto-1)*.6);
   nevado.rotation.set(-.20*enMedio(t,1.0,1.45,1.58,1.66)+.30*enMedio(t,1.60,1.74,1.9,2.4),NEV.giro+hacia*suave(t,0,.55)*(1-suave(t,4.6,5.3)),.07*risa*Math.sin(tr*7.5));
-  // El brazo sube y se va hacia atrás, y luego latiguea hacia el frente
   brazoNieve.rotation.set(-1.05*enMedio(t,1.05,1.5,1.60,1.66)+1.30*enMedio(t,1.62,1.74,1.95,2.6),0,.75*enMedio(t,1.0,1.4,1.80,2.4)+.25*risa*Math.sin(tr*15));
-  // El muñequito voltea la cabeza a verlo antes de que le llegue la bola
   if(!c.miro&&t>=.85){ c.miro=true; monito.userData.mira(Math.atan2(NEV.x-mu.x,NEV.z-mu.z)-monito.rotation.y,4.3); }
-  // La bola: primero en la mano, luego volando hasta la cabeza del muñequito
   const enMano=t>=1.05&&t<1.70, vuela=t>=1.70&&t<2.4; bolaNieve.visible=enMano||vuela;
   if(enMano||(vuela&&!c.desde)){ nevado.updateWorldMatrix(true,true); puntaBrazo.set(.66,.50,.14); brazoNieve.localToWorld(puntaBrazo); if(enMano) bolaNieve.position.copy(puntaBrazo); else c.desde=puntaBrazo.clone(); }
   if(vuela){ const u=(t-1.70)/.7, d=c.desde; bolaNieve.position.set(d.x+(mu.x-d.x)*u,d.y+(1.95-d.y)*u+.75*Math.sin(Math.PI*u),d.z+(mu.z-d.z)*u); }
-  // Le pega: el muñequito se apachurra y reclama, con la hora del momento
   if(!c.dio&&t>=2.4){ c.dio=true; monito.userData.toca(); const l=FRASES.toques.bolazo||[], texto=l[(c.turno-1)%Math.max(1,l.length)];
     if(texto){ const f=new Date(), h=f.getHours()%12||12, hora=(h===1?"a la ":"a las ")+h+":"+String(f.getMinutes()).padStart(2,"0"); decir(texto.replace("{hora}",hora),3.4); proximaFrase=6.5; } }
 }
-// El moño se desamarra, cae en la nieve a un lado del muñequito, y él lo regresa a su lugar con magia. Medidas del árbol
-const MONO0={p:mono.position.clone(),r:mono.rotation.clone(),s:1.12}, CAIDA=new T.Vector3(-.66/ESC,.07,4.35/ESC), centroMono=new T.Vector3();
+const MONO0={p:mono.position.clone(),r:mono.rotation.clone(),s:1.12}, CAIDA=new T.Vector3(-.66/ESC,.07,4.35/ESC), centroMono=new T.Vector3(), RCAIDA=Math.hypot(CAIDA.x,CAIDA.z), ACAIDA=Math.atan2(CAIDA.x,CAIDA.z), R45=radio(.45)+.09;
 const brillos=(()=>{
   const n=70, g=new T.BufferGeometry(), p=new Float32Array(n*3), k=[]; for(let i=0;i<n;i++) k.push([Math.random()*TAU,.5+2.1*Math.random(),Math.random()*TAU,1.5+2.5*Math.random()]);
   g.setAttribute('position',new T.BufferAttribute(p,3));
@@ -1620,24 +1530,21 @@ const brillos=(()=>{
 })();
 function animaMono(c,fin){
   const t=c.t, mu=monito.position, regreso=u=>1+2.70158*Math.pow(u-1,3)+1.70158*Math.pow(u-1,2);
-  if(fin){ mono.position.copy(MONO0.p); mono.rotation.copy(MONO0.r); mono.scale.setScalar(MONO0.s); lazos.forEach((m,i)=>{ m.rotation.z=i?.10:.16; m.scale.set(1,1,1); }); brillos.m.visible=false; c.cae=false; c.dura=0; return; }
-  // Se afloja: los lazos se cuelgan y se desinflan. Al final se vuelven a inflar de golpe
-  const flojo=suave(t,.15,.75)*(1-(t>6?regreso(Math.min(1,(t-6)/.6)):0));
-  lazos.forEach((m,i)=>{ const q=i?1:-1; m.rotation.z=(i?.10:.16)-q*1.05*flojo; m.scale.set(1,1-.35*flojo,1-.45*flojo); });
-  // Cae dando vueltas hasta la nieve y rebota tantito; con la magia sube girando a su lugar
-  const baja=Math.min(1,Math.max(0,(t-.6)/1.15)), sube=suave(t,4.4,6.0), lado=(1-(1-baja)**2)*(1-sube), caida=baja*baja*(1-sube);
-  const rebota=t>1.75&&t<3?.10*Math.exp(-(t-1.75)*5)*Math.abs(Math.sin((t-1.75)*11)):0, a=MONO0.p;
-  mono.position.set(a.x+(CAIDA.x-a.x)*lado,a.y+(CAIDA.y-a.y)*caida+rebota,a.z+(CAIDA.z-a.z)*lado);
-  mono.rotation.set(MONO0.r.x-1.40*suave(baja,.5,1)*(1-sube),MONO0.r.y+2*TAU*sube,MONO0.r.z+5.5*baja*(1-sube)+.22*Math.exp(-t*3)*Math.sin(t*18));
-  mono.scale.setScalar(MONO0.s*(1-.35*suave(t,.6,1.6)*(1-sube))*(1+.12*enMedio(t,5.9,6.05,6.1,6.5)));
-  // Brillitos de la magia, alrededor del moño
-  const luz=enMedio(t,3.9,4.3,6.3,6.9); brillos.m.visible=luz>0; brillos.m.material.opacity=.95*luz;
-  if(luz>0){ mono.getWorldPosition(centroMono); brillos.k.forEach(([a0,r0,f,v],i)=>{ const an=a0+t*v, r=r0*(.6+.4*Math.sin(t*3+f)); brillos.p.set([centroMono.x+Math.cos(an)*r,centroMono.y+1.2*Math.sin(t*2.2+f),centroMono.z+Math.sin(an)*r],i*3); }); brillos.m.geometry.attributes.position.needsUpdate=true; }
-  // El muñequito voltea a verlo y reclama, luego hace la magia y al final avisa que ya quedó
+  if(fin){ mono.position.copy(MONO0.p); mono.rotation.copy(MONO0.r); mono.scale.setScalar(MONO0.s); lazos.forEach((m,i)=>{ m.rotation.z=i?.10:.16; m.scale.set(1,1,1); }); deslizaListones(0); brillos.m.visible=false; c.cae=false; c.dura=0; return; }
+  const flojo=suave(t,.1,1.0)*(1-(t>6.7?regreso(Math.min(1,(t-6.7)/.6)):0));
+  lazos.forEach((m,i)=>{ const q=i?1:-1; m.rotation.z=(i?.10:.16)-q*1.05*flojo; m.scale.set(1-.78*flojo,1-.45*flojo,1-.5*flojo); });
+  const s=suave(t,.8,2.6)*(1-suave(t,5.1,6.7)), v=Math.min(1,s/.75), w=Math.max(0,(s-.75)/.25);
+  deslizaListones(2.11*v+.36*w);
+  const y=w>0?.45-.38*w*w:2.56-2.11*v, R=w>0?R45+(RCAIDA-R45)*w:radio(y)+.02+.07*suave(v,0,.2), an=FRENTE+(ACAIDA-FRENTE)*suave(s,0,1), meneo=suave(s,.05,.3)*(1-suave(s,.85,1));
+  mono.position.set(Math.sin(an)*R,y,Math.cos(an)*R);
+  mono.rotation.set(MONO0.r.x-.50*suave(s,.05,.4)-.85*suave(s,.75,1),an,MONO0.r.z+.12*Math.sin(t*4)*meneo);
+  mono.scale.setScalar(MONO0.s*(1-.25*Math.min(1,Math.max(0,flojo)))*(1+.12*enMedio(t,6.6,6.75,6.8,7.2)));
+  const luz=enMedio(t,4.6,5.0,7.0,7.6); brillos.m.visible=luz>0; brillos.m.material.opacity=.95*luz;
+  if(luz>0){ mono.getWorldPosition(centroMono); brillos.k.forEach(([a0,r0,f,vel],i)=>{ const a=a0+t*vel, r=r0*(.6+.4*Math.sin(t*3+f)); brillos.p.set([centroMono.x+Math.cos(a)*r,centroMono.y+1.2*Math.sin(t*2.2+f),centroMono.z+Math.sin(a)*r],i*3); }); brillos.m.geometry.attributes.position.needsUpdate=true; }
   const dice=(i,dura)=>{ const x=(FRASES.toques['moñoSeCae']||[])[i]; if(x){ decir(x,dura); proximaFrase=dura+4; } };
-  if(!c.h1&&t>=1.78){ c.h1=true; monito.userData.mira(Math.atan2(CAIDA.x*ESC-mu.x,CAIDA.z*ESC-mu.z)-monito.rotation.y,3.4); dice(0,2.3); }
-  if(!c.h2&&t>=4.0){ c.h2=true; monito.userData.magia(2.3); dice(1,2.2); }
-  if(!c.h3&&t>=6.3){ c.h3=true; dice(2,3.2); }
+  if(!c.h1&&t>=2.6){ c.h1=true; monito.userData.mira(Math.atan2(CAIDA.x*ESC-mu.x,CAIDA.z*ESC-mu.z)-monito.rotation.y,3.4); dice(0,2.0); }
+  if(!c.h2&&t>=4.7){ c.h2=true; monito.userData.magia(2.3); dice(1,2.2); }
+  if(!c.h3&&t>=7.0){ c.h3=true; dice(2,3.2); }
 }
 function animaCosas(dt){
   chispa=0; animaSueltas(dt);
@@ -1652,11 +1559,9 @@ function animaCosas(dt){
   }
 }
 function reaccionar(c){
-  // El moño: después de avisar que se desamarra, el siguiente toque lo tira. Mientras está en el suelo no se le hace caso
-  if(c.n==='moño'){ if(c.cae) return; if(c.aviso){ c.aviso=false; c.cae=true; c.t=0; c.dura=7.3; c.h1=c.h2=c.h3=false; proximaFrase=10; return; } }
+  if(c.n==='moño'){ if(c.cae) return; if(c.aviso){ c.aviso=false; c.cae=true; c.t=0; c.dura=8.0; c.h1=c.h2=c.h3=false; proximaFrase=10; return; } }
   c.t=0;
   let lista=FRASES.toques[c.n]||[], i=c.turno++%Math.max(1,lista.length);
-  // El farol se apaga y se prende; la frase va según cómo quedó
   if(c.n==='farol'){ const f=c.f; f.prendido=!f.prendido; f.h.visible=f.prendido; if(f.l) f.l.intensity=f.prendido?9:0; i=f.prendido?1:0; }
   const texto=lista[i];
   if(c.n==='arbol'&&/esferas/i.test(texto||'')) tirarEsferas();
@@ -1664,7 +1569,6 @@ function reaccionar(c){
   if(c.n==='moño'&&/desamarra/i.test(texto||'')) c.aviso=true;
   if(texto){ const dura=Math.max(2.6,1.4+texto.length*.075); decir(texto,dura); proximaFrase=dura+3; }
 }
-// La cosa más cercana a la cámara bajo el dedo; 'yo' es el muñequito
 function cosaTocada(){
   let mejor=null, d=Infinity;
   const mira=(c,zona)=>{ const h=rayo.intersectObject(zona,true)[0]; if(h&&h.distance<d){ d=h.distance; mejor=c; } };
@@ -1672,7 +1576,6 @@ function cosaTocada(){
   return mejor;
 }
 
-// ---- Nieve y estrella fugaz ----
 const NN=700, np=[], ns=[]; for(let i=0;i<NN;i++){ const r=12.5*Math.sqrt(rnd()),a=rnd()*TAU; np.push(Math.cos(a)*r,rnd()*20,Math.sin(a)*r); ns.push(.5+rnd()); }
 const ng=new T.BufferGeometry(); ng.setAttribute('position',new T.Float32BufferAttribute(np,3)); ng.setAttribute('k',new T.Float32BufferAttribute(ns,1));
 const nu={t:{value:0},px:{value:60}};
@@ -1686,12 +1589,10 @@ const fugaz=new T.Mesh(new T.PlaneGeometry(16,.16),new T.ShaderMaterial({transpa
   fragmentShader:'varying vec2 v;uniform float a;void main(){float y=1.-abs(v.y*2.-1.);gl_FragColor=vec4(vec3(1.,.95,.82)*pow(v.x,3.)*y*a,1.);}'}));
 fugaz.visible=false; mundo.add(fugaz); let proxima=9, vuelo=-1;
 
-// ---- Imagen final ----
 const blanco=new T.WebGLRenderTarget(4,4,{type:T.HalfFloatType,samples:4}), compo=new EffectComposer(render,blanco);
 const resplandor=new UnrealBloomPass(new T.Vector2(256,256),.30,.45,1.0);
 compo.addPass(new RenderPass(mundo,camara)); compo.addPass(resplandor); compo.addPass(new OutputPass());
 
-// ---- Cámara ----
 let conVideo=false, modo='sobre', luz=0, luzMeta=0, quieto=false, W=1,H=1, dprMax=matchMedia('(pointer:coarse)').matches?1.75:2;
 const v={az:-.55,el:.12,dist:90,y:2,ox:0,oy:0}, meta={...v}; let ritmo=1.1, giro=0, elev=0, toque=null, ultimo=-99, reloj=0;
 function encuadre(){
@@ -1711,7 +1612,6 @@ lienzo.addEventListener('pointerdown',e=>{toque={x:e.clientX,y:e.clientY};pulso=
 lienzo.addEventListener('pointermove',e=>{ if(!toque||modo==='sobre'||cerca)return; giro-=(e.clientX-toque.x)*.006; elev=T.MathUtils.clamp(elev+(e.clientY-toque.y)*.003,-.38,.55); toque={x:e.clientX,y:e.clientY}; ultimo=reloj; });
 for(const n of ['pointerup','pointercancel']) lienzo.addEventListener(n,e=>{
   toque=null;
-  // De lejos, un toque corto sobre el muñequito acerca la cámara. De cerca, la mano abre la carta y el resto lo apachurra
   if(n!=='pointerup'||!pulso||modo!=='isla'||performance.now()-pulso.t>600||Math.hypot(e.clientX-pulso.x,e.clientY-pulso.y)>12) return;
   const m=dondeMano(), dioMano=!!m&&Math.hypot(m.x-e.clientX,m.y-e.clientY)<m.r;
   rayo.setFromCamera(new T.Vector2(e.clientX/W*2-1,1-e.clientY/H*2),camara);
@@ -1722,11 +1622,9 @@ for(const n of ['pointerup','pointercancel']) lienzo.addEventListener(n,e=>{
   else if(cosa) reaccionar(cosa);
 });
 
-// ---- Globito de lo que dice el muñequito ----
 const rayo=new T.Raycaster(), globo=document.getElementById('globo'), coronilla=new T.Vector3();
 const FRASES=typeof CARTA!=='undefined'&&CARTA.frases?{sueltas:CARTA.frases,apachurro:CARTA.apachurro,mano:CARTA.fraseMano,toques:CARTA.toques||{}}:{sueltas:[],apachurro:'',mano:'',toques:{}};
 let proximaFrase=3.5, finFrase=-1, turnoFrase=0, sueltaN=0, cerca=true, cartaVista=false;
-// Dónde queda en la pantalla la mano con el sobre, con un radio cómodo para el dedo. Nada si el árbol la tapa
 const enMano=new T.Vector3();
 function dondeMano(){
   if(Math.cos(v.az-.275)<=.3) return null;
@@ -1734,7 +1632,6 @@ function dondeMano(){
   const d=camara.position.distanceTo(enMano); enMano.project(camara);
   return {x:(enMano.x+1)/2*W,y:(1-enMano.y)/2*H,r:Math.max(26,.34*H/(2*d*Math.tan(camara.fov*Math.PI/360)))};
 }
-// De cerca la cámara se queda frente al muñequito; así abre la página. De lejos se ve toda la isla y se puede girar
 function ponerCerca(si,avisa){
   cerca=si;
   if(si){ const d=-.025-giro, vuelta=Math.PI*2; giro+=((d+Math.PI)%vuelta+vuelta)%vuelta-Math.PI; elev=0; } else encuadre();
@@ -1743,11 +1640,8 @@ function ponerCerca(si,avisa){
 function decir(texto,dura){ if(!texto) return; globo.textContent=texto; finFrase=reloj+dura; monito.userData.habla(Math.min(1.8,.4+texto.length*.05)); }
 function ponerGlobo(dt){
   if(modo==='isla'&&FRASES.sueltas.length){ proximaFrase-=dt; if(proximaFrase<0&&reloj>finFrase){
-    // Mientras no abran la carta, una de cada tres frases pide que le toquen la mano; la primera también
     const pide=FRASES.mano&&!cartaVista&&turnoFrase%3===0; turnoFrase++;
-    // Las frases largas se quedan más tiempo, para que dé tiempo de leerlas
     const frase=pide?FRASES.mano:FRASES.sueltas[sueltaN++%FRASES.sueltas.length]; decir(frase,Math.max(3.6,1.6+frase.length*.075)); proximaFrase=(cartaVista?8:6)+Math.random()*4; } }
-  // Solo se ve en la isla y cuando el árbol no lo tapa
   const ver=modo==='isla'&&reloj<finFrase&&Math.cos(v.az-.275)>.3;
   globo.classList.toggle('ver',ver); if(!ver) return;
   monito.updateWorldMatrix(true,false); coronilla.set(0,2.42,0).applyMatrix4(monito.matrixWorld).project(camara);
@@ -1761,7 +1655,6 @@ function cuadro(ahora){
   requestAnimationFrame(cuadro);
   if(document.hidden){antes=ahora;return;}
   const real=(ahora-antes)/1000, dt=Math.min(real,.05); antes=ahora; reloj+=dt;
-  // Si el equipo va lento, baja la resolución y al final quita el resplandor.
   if(real<.5&&++cuadros>30){ lentos=lentos*.95+real*.05; if(lentos>.034&&cuadros>90){ cuadros=0; lentos=0; if(dprMax>1.01){dprMax=dprMax>1.4?1.35:1;medir();} else resplandor.enabled=false; } }
   paso(dt);
 }
@@ -1788,7 +1681,6 @@ window.escena={
   video(si){ conVideo=si; encuadre(); },
   modo(m){ modo=m; ritmo=m==='carta'?.95:1.5; if(m==='sobre'){giro=0;elev=0;} encuadre(); if(m==='isla'&&cerca) ponerCerca(true); },
   cerca(si){ ponerCerca(si); },
-  // Para las pruebas: dónde queda cada cosa en la pantalla y si está brincando
   _sueltas(){ return sueltas.map(e=>[e.t>=0,+e.m.position.y.toFixed(2),+(e.m.scale.x/e.g).toFixed(2)]); },
   _cosas(){ return cosas.map(c=>{ const p=new T.Vector3(); c.zona.getWorldPosition(p); if(c.n==='bolsa') p.y+=.6; p.project(camara); return {n:c.n,x:Math.round((p.x+1)/2*W),y:Math.round((1-p.y)/2*H),brinca:c.t>=0,t:+c.t.toFixed(2),prendido:c.f?.prendido}; }); },
   luz(p){luzMeta=p;}, quieto(q){quieto=q;}, _v:v, _mano:dondeMano, _info:()=>({tri:(()=>{render.info.autoReset=false;render.info.reset();render.setRenderTarget(null);render.render(mundo,camara);const n=[render.info.render.triangles,render.info.render.calls];render.info.autoReset=true;return n;})(),dpr:render.getPixelRatio(),bloom:resplandor.enabled})
