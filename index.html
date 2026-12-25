@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="d9f7559dbe"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
+<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="be82be3e41"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#04090d">
 <title>Una carta para ti</title>
 <script>
-const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"moñoSeCae":["¡Te dije que no lo jalaras!","A ver, tantita magia...","Listo. Ya no le muevas, ¿eh?"],"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo","No lo jales, que se desamarra","Si se cae, me aplasta","Me tardé más en el moño que en todo lo demás","Dicen que está chueco, yo lo veo bien","El tuyo quedó más bonito, ya sé","No alcanzo a acomodarlo, estoy muy chaparro","Con ese moño hasta yo parezco regalo","Lo amarré yo solito, ¿eh?"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido","No lo piques, que se enoja","Ese mono trae algo contra mí","Ni lo voltees a ver, se crece"],"bolazo":["¿Nunca te han puesto una verguiza {hora}?","¡Órale! ¿Y yo qué te hice?","Síguele y te pongo al sol","A la otra te quito la zanahoria","Te salvas porque es Navidad","¡En la cara no, que me tardé en peinarme!","Ya estuvo, mono, te voy a derretir"],"bolsa":["Esas son para ti","Tal vez no son libros, pero te van a gustar","No se vale abrirlas antes de tiempo"]},"cancion":"luces","cifrado":"4YAFW2N8JfEbOAwyeDXsr1NxXJIPMHMqbMOL8xmH_Ga4D4Lgg8NXTm0JnT7nV6Ljglezp-Rx5-RIGxBaod12vxVCvFC_abDUKrD-4T1vqzi_0u2l47oPE7DEuage3PRMAWdp8kSm3llfrfSsZeeNA6VWqnmao0EFA6Fxtjz0WDIz4iskM0-I_93jMxZMmiUPwswrScfrhgRUTYSZ_m1LahKISuo0UX8rnaIY5SRG5AbcMLbAJdL-oKoXYEUVDTAlfxZn0TdusLiThQgaGdEaOjPP0-5lJagQiQACwqXR0fCfhXLx1uT-pCdTZibRFQCXu5J-Benf3B5fM_JvEDa3Ss0"};
+const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"moñoSeCae":["¡Te dije que no lo jalaras!","A ver, tantita magia...","Listo. Ya no le muevas, ¿eh?"],"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo","No lo jales, que se desamarra","Si se cae, me aplasta","Me tardé más en el moño que en todo lo demás","Dicen que está chueco, yo lo veo bien","El tuyo quedó más bonito, ya sé","No alcanzo a acomodarlo, estoy muy chaparro","Con ese moño hasta yo parezco regalo","Lo amarré yo solito, ¿eh?"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido","No lo piques, que se enoja","Ese mono trae algo contra mí","Ni lo voltees a ver, se crece"],"bolazo":["¿Nunca te han puesto una verguiza {hora}?","¡Órale! ¿Y yo qué te hice?","Síguele y te pongo al sol","A la otra te quito la zanahoria","Te salvas porque es Navidad","¡En la cara no, que me tardé en peinarme!","Ya estuvo, mono, te voy a derretir"],"bolsa":["Esas son para ti","Tal vez no son libros, pero te van a gustar","No se vale abrirlas antes de tiempo"]},"cancion":"luces","cifrado":"6XXDH71DVKT_kLqky-wdgjabggINX28o6Z_g_C4TJ6rwJ7zlqBIVFiWBBdTOAtAKvvvWw0bD_unE3dVTSuAVjig0v9ut8E2Uuj7jAklMHMwTB-Mzr2PPHiaGDFyss7bpc-2d53V8iOvn377IrzaNnH8DKfzoFSB1RPw5Zxr_HBLWDAYu603RdHYpNbfhTV9egT4xfLo0u5Ly-JsmOdZfNZ0LD7Q2t3vx1QEuzzMMTaA0yyN3UCZz6kIFBgbrW6924u1JrOxbL4YrxZbcEmSw8M3OyMomXNHV5joFcAXez5lwGm_Of8T1qztwlN4LygX7aKGhJ1SdvRPnnYqjEGNUgmg"};
 </script>
 <style>
 *{box-sizing:border-box;margin:0}
@@ -1389,17 +1389,48 @@ for(const q of [-1,1]){
   const m=new T.Mesh(g,terciopelo); m.rotation.z=q>0?.10:.16; mono.add(m); lazos.push(m);
 }
 { const nudo=new T.Mesh(superficie(24,24,(u,k)=>{const a=u*Math.PI,b=k*TAU,s=Math.pow(Math.sin(a),.6);return [.072*s*Math.cos(b),.105*Math.cos(a),(.098+.006*Math.sin(b*7))*s*Math.sin(b)];}),terciopelo); mono.add(nudo); }
-const PISO=.035, liston=(q,fin,abre,d)=>(u,k)=>{
-  const y0=2.50+(fin-2.50)*u-d, e=Math.max(0,PISO-y0), y=Math.max(PISO,y0), enPiso=T.MathUtils.smoothstep(e,0,.06);
-  const A=FRENTE+q*(.30+abre*Math.pow(u,.85)*.92)+.05*Math.sin(u*9+q)+.16*enPiso*Math.sin(e*11+q*2), w=(k-.5)*(.125+.035*u), corte=u>.985?(k-.5)*.07*q:0;
-  const R=Math.max(radio(y+.02),.06)+.075+.018*Math.sin(u*17+q)+.010*Math.cos((k-.5)*6)+enPiso*(.05+.16*(1-Math.exp(-2.2*e))+.03*Math.sin(e*19));
-  return [Math.sin(A)*R+Math.cos(A)*w, y+(corte+w*q*.32)*(1-enPiso)+enPiso*(.012+.014*Math.sin(e*27+q)), Math.cos(A)*R-Math.sin(A)*w];
+const PISO=.035, liston=(q,fin,abre)=>(u,k)=>{
+  const y=2.50+(fin-2.50)*u, A=FRENTE+q*(.30+abre*Math.pow(u,.85)*.92)+.05*Math.sin(u*9+q), w=(k-.5)*(.125+.035*u), corte=u>.985?(k-.5)*.07*q:0;
+  const R=Math.max(radio(y+.02),.06)+.075+.018*Math.sin(u*17+q)+.010*Math.cos((k-.5)*6);
+  return [Math.sin(A)*R+Math.cos(A)*w, y+corte+w*q*.32, Math.cos(A)*R-Math.sin(A)*w];
 };
-const listones=[[-1,.17,1.02],[1,.60,.86]].map(([q,fin,abre])=>{ const g=superficie(90,8,liston(q,fin,abre,0)), m=new T.Mesh(g,terciopelo); m.frustumCulled=false; arbol.add(m); return {g,q,fin,abre}; });
-function deslizaListones(d,e1,e2){
-  for(const l of listones){ const f=liston(l.q,l.fin-(l.q<0?e1:e2),l.abre,d), a=l.g.attributes.position; let n=0;
-    for(let i=0;i<=90;i++)for(let j=0;j<=8;j++){ const v=f(i/90,j/8); a.setXYZ(n++,v[0],v[1],v[2]); }
-    a.needsUpdate=true; l.g.computeVertexNormals(); }
+const listones=[[-1,.17,1.02],[1,.60,.86]].map(([q,fin,abre])=>{
+  const f=liston(q,fin,abre), g=superficie(90,8,f), m=new T.Mesh(g,terciopelo); m.frustumCulled=false; arbol.add(m);
+  const centro=[], ancho=[];
+  for(let i=0;i<=90;i++){ const a=f(i/90,0), b=f(i/90,1); centro.push(new T.Vector3(...f(i/90,.5))); ancho.push(Math.hypot(b[0]-a[0],b[1]-a[1],b[2]-a[2])); }
+  const largo=centro.slice(1).map((v,i)=>v.distanceTo(centro[i]));
+  return {g,base:Float32Array.from(g.attributes.position.array),centro,ancho,largo,total:largo.reduce((a,b)=>a+b,0),tenso:1,estira:1,fase:0,caido:null,p:centro.map(v=>v.clone()),v:centro.map(v=>v.clone())};
+});
+const _t=new T.Vector3(), _n=new T.Vector3(), _r=new T.Vector3(), _s=new T.Vector3(), _a=new T.Vector3();
+function pintaListon(l){
+  const P=l.p, a=l.g.attributes.position; let n=0; _a.set(Math.cos(FRENTE),0,-Math.sin(FRENTE));
+  for(let i=0;i<=90;i++){
+    const q=P[i]; _t.subVectors(P[Math.min(90,i+1)],P[Math.max(0,i-1)]).normalize();
+    const r=Math.hypot(q.x,q.z); if(r>1e-3) _r.set(q.x/r,0,q.z/r); else _r.set(Math.sin(FRENTE),0,Math.cos(FRENTE));
+    const e=1-T.MathUtils.smoothstep(q.y,.06,.30), lejos=T.MathUtils.smoothstep(r-radio(Math.max(q.y,.39)),.14,.45); _n.set((_r.x*(1-lejos)+Math.sin(FRENTE)*lejos)*(1-e),e,(_r.z*(1-lejos)+Math.cos(FRENTE)*lejos)*(1-e));
+    _s.crossVectors(_t,_n); if(_s.lengthSq()<.04) _s.crossVectors(_t,_r); if(_s.lengthSq()<.04) _s.copy(_a); _s.normalize(); if(_s.dot(_a)<0) _s.negate(); _a.copy(_s);
+    for(let j=0;j<=8;j++){ const w=(j/8-.5)*l.ancho[i]; a.setXYZ(n++,q.x+_s.x*w,q.y+_s.y*w,q.z+_s.z*w); }
+  }
+  a.needsUpdate=true; l.g.computeVertexNormals();
+}
+function quietoListon(l){ l.fase=0; l.g.attributes.position.array.set(l.base); l.g.attributes.position.needsUpdate=true; l.g.computeVertexNormals(); }
+let estorbos=null;
+function choqueListon(a,b,i){
+  const piso=PISO+i*.0005;
+  if(!estorbos) estorbos=[[monito.position.x,1.9,monito.position.z,1.0],[monito.position.x,.8,monito.position.z,.65],...bolsas.map(o=>[o.position.x,.75,o.position.z,.8]),[NEV.x,1.2,NEV.z,.95]].map(v=>v.map(n=>n/ESC));
+  for(const [cx,cy,cz,R] of estorbos){ const dx=a.x-cx, dy=a.y-cy, dz=a.z-cz, d=Math.hypot(dx,dy,dz); if(d<R&&d>1e-5){ const k=R/d; a.x=cx+dx*k; a.y=cy+dy*k; a.z=cz+dz*k; b.x+=(a.x-b.x)*.2; b.y+=(a.y-b.y)*.2; b.z+=(a.z-b.z)*.2; } }
+  if(a.y<piso){ a.y=piso; b.x+=(a.x-b.x)*.5; b.z+=(a.z-b.z)*.5; }
+  if(a.y<2.62){ const r=Math.hypot(a.x,a.z), R=radio(Math.max(a.y,.39))+.09;
+    if(r<R){ if(r<1e-4){ a.x=Math.sin(FRENTE)*R; a.z=Math.cos(FRENTE)*R; } else { a.x*=R/r; a.z*=R/r; } b.x+=(a.x-b.x)*.12; b.y+=(a.y-b.y)*.12; b.z+=(a.z-b.z)*.12; } }
+}
+function pasoListon(l,dt,fijo){
+  const P=l.p, V=l.v, n=P.length, g=2.4*dt*dt;
+  for(let i=fijo?1:0;i<n;i++){ const a=P[i], b=V[i], x=a.x, y=a.y, z=a.z; a.x+=(x-b.x)*.985; a.y+=(y-b.y)*.985-g; a.z+=(z-b.z)*.985; b.set(x,y,z); }
+  for(let k=0;k<8;k++){
+    for(let i=0;i<n-1;i++){ const a=P[i], b=P[i+1], dx=b.x-a.x, dy=b.y-a.y, dz=b.z-a.z, d=Math.hypot(dx,dy,dz)||1e-6, e=(d-l.largo[i]*l.estira)/d;
+      if(fijo&&i===0){ b.x-=dx*e; b.y-=dy*e; b.z-=dz*e; } else { a.x+=dx*e*.5; a.y+=dy*e*.5; a.z+=dz*e*.5; b.x-=dx*e*.5; b.y-=dy*e*.5; b.z-=dz*e*.5; } }
+    for(let i=fijo?1:0;i<n;i++) choqueListon(P[i],V[i],i);
+  }
 }
 
 const N=230, focoGeo=new T.SphereGeometry(.0135,7,5), focos=new T.InstancedMesh(focoGeo,new T.MeshBasicMaterial({toneMapped:true}),N);
@@ -1532,31 +1563,49 @@ const brillos=(()=>{
   const m=new T.Points(g,new T.PointsMaterial({map:new T.CanvasTexture(c),color:'#ffe9b0',size:.5,transparent:true,opacity:0,depthWrite:false,blending:T.AdditiveBlending}));
   m.visible=false; m.frustumCulled=false; mundo.add(m); return {m,p,k};
 })();
-function animaMono(c,fin){
+function animaMono(c,fin,dt){
   const t=c.t, mu=monito.position, regreso=u=>1+2.70158*Math.pow(u-1,3)+1.70158*Math.pow(u-1,2), nudo=mono.children[2], tope=x=>Math.min(1,Math.max(0,x));
-  const arma=(a,b,n)=>{ [[lazos[0],a],[lazos[1],b],[nudo,n]].forEach(([m,k])=>{ m.scale.setScalar(Math.max(.001,k)); m.visible=k>.02; }); };
-  if(fin){ arma(1,1,1); mono.rotation.copy(MONO0.r); mono.scale.setScalar(MONO0.s); deslizaListones(0,0,0); brillos.m.visible=false; c.cae=false; c.dura=0; return; }
-  const sube=t>=5.8, j1=suave(t,.25,1.25), j2=suave(t,1.35,2.35), suelta=suave(t,2.35,2.75);
-  const n1=t>7.2?regreso(tope((t-7.2)/.45)):0, r1=t>7.45?regreso(tope((t-7.45)/.5)):0, r2=t>7.75?regreso(tope((t-7.75)/.5)):0;
-  arma(sube?r2:1-j2,sube?r1:1-j1,sube?n1:1-suelta);
-  const d=2.47*suave(t,2.6,4.2)*(1-suave(t,5.8,7.2));
-  deslizaListones(d,.50*(sube?1-tope(r1):j1),.45*(sube?1-tope(r2):j2));
-  mono.rotation.set(MONO0.r.x,MONO0.r.y,MONO0.r.z+.10*Math.sin(Math.PI*j1)-.10*Math.sin(Math.PI*j2)+.05*Math.exp(-t*5)*Math.sin(t*30));
-  mono.scale.setScalar(MONO0.s*(1+.10*enMedio(t,8.1,8.2,8.25,8.6)));
+  const lazo=(m,k)=>{ m.scale.set(Math.max(.001,k),.7+.3*k,.8+.2*k); m.visible=k>.03; };
+  if(fin){ lazo(lazos[0],1); lazo(lazos[1],1); nudo.scale.setScalar(1); nudo.visible=true; mono.rotation.copy(MONO0.r); mono.scale.setScalar(MONO0.s); listones.forEach(quietoListon); brillos.m.visible=false; c.cae=false; c.dura=0; return; }
+  const j=[suave(t,.35,1.15),suave(t,1.5,2.3)], sube=t>=5.8;
+  const nace=[t>7.9?regreso(tope((t-7.9)/.5)):0,t>7.6?regreso(tope((t-7.6)/.5)):0], n1=t>7.4?regreso(tope((t-7.4)/.45)):0, kn=sube?n1:1-suave(t,2.45,2.75);
+  lazo(lazos[1],sube?nace[1]:1-j[0]); lazo(lazos[0],sube?nace[0]:1-j[1]);
+  nudo.scale.setScalar(Math.max(.001,kn)); nudo.visible=kn>.03;
+  mono.rotation.set(MONO0.r.x,MONO0.r.y,MONO0.r.z+.10*Math.sin(Math.PI*j[0])-.10*Math.sin(Math.PI*j[1])+.05*Math.exp(-t*5)*Math.sin(t*30));
+  mono.scale.setScalar(MONO0.s*(1+.10*enMedio(t,8.2,8.3,8.35,8.7)));
+  let altura=0;
+  listones.forEach((l,i)=>{
+    const s=t-(i?1.35:.2), P=l.p, C=l.centro;
+    if(s<0) return;
+    if(s<1.1){
+      const tira=suave(s,0,.22), R=1.15+.35*j[i], an=FRENTE+(i?.55:-.55), fx=Math.sin(an)*R, fy=.50+.10*j[i], fz=Math.cos(an)*R;
+      for(let k=0;k<=90;k++){ const u=k/90, o=C[k]; P[k].set(o.x+(C[0].x+(fx-C[0].x)*u-o.x)*tira,o.y+(C[0].y+(fy-C[0].y)*u-.05*Math.sin(Math.PI*u)-o.y)*tira,o.z+(C[0].z+(fz-C[0].z)*u-o.z)*tira); }
+      l.fase=1;
+    } else if(t<5.8){
+      if(l.fase===1){ l.fase=2; for(let k=0;k<=90;k++) l.v[k].copy(P[k]); for(let k=0;k<90;k++) l.largo[k]=P[k].distanceTo(P[k+1]); l.tenso=l.largo.reduce((a,b)=>a+b,0); }
+      if(l.fase===2&&t>=2.6){ l.fase=3; for(let k=0;k<25;k++){ const r=Math.hypot(P[k].x,P[k].z)||1; l.v[k].x-=P[k].x/r*.012; l.v[k].z-=P[k].z/r*.012; } }
+      l.estira=1+(Math.max(1,(l.total+.45)/l.tenso)-1)*suave(s,1.1,1.7);
+      pasoListon(l,Math.min(dt,.034),l.fase===2);
+    } else if(t<7.6){
+      if(l.fase!==4){ l.fase=4; l.caido=P.map(v=>v.clone()); }
+      for(let k=0;k<=90;k++){ const e=suave(tope((t-5.8-.5*k/90)/1.2),0,1), a=l.caido[k], b=C[k], arco=Math.sin(Math.PI*e), r=Math.hypot(b.x,b.z)||1; P[k].set(a.x+(b.x-a.x)*e+b.x/r*.25*arco,a.y+(b.y-a.y)*e+.15*arco,a.z+(b.z-a.z)*e+b.z/r*.25*arco); }
+    } else { if(l.fase!==0) quietoListon(l); return; }
+    pintaListon(l); altura+=P[45].y/2;
+  });
   const luz=enMedio(t,5.3,5.7,8.2,8.8); brillos.m.visible=luz>0; brillos.m.material.opacity=.95*luz;
-  if(luz>0){ const alto=Math.max(.25,2.5-d), cy=alto*ESC, ancho=radio(alto)*ESC+.3;
+  if(luz>0){ const alto=Math.max(.3,t<7.6?altura:2.5), cy=alto*ESC, ancho=radio(Math.max(.39,alto))*ESC+.4;
     brillos.k.forEach(([a0,r0,f,vel],i)=>{ const a=a0+t*vel, r=ancho+.5*r0*(.6+.4*Math.sin(t*3+f)); brillos.p.set([Math.cos(a)*r,cy+1.2*Math.sin(t*2.2+f),Math.sin(a)*r],i*3); }); brillos.m.geometry.attributes.position.needsUpdate=true; }
   const dice=(i,dura)=>{ const x=(FRASES.toques['moñoSeCae']||[])[i]; if(x){ decir(x,dura); proximaFrase=dura+4; } };
-  if(!c.h1&&t>=3.0){ c.h1=true; monito.userData.mira(Math.atan2(CAIDA.x*ESC-mu.x,CAIDA.z*ESC-mu.z)-monito.rotation.y,3.6); dice(0,2.0); }
+  if(!c.h1&&t>=3.4){ c.h1=true; monito.userData.mira(Math.atan2(CAIDA.x*ESC-mu.x,CAIDA.z*ESC-mu.z)-monito.rotation.y,3.4); dice(0,2.0); }
   if(!c.h2&&t>=5.4){ c.h2=true; monito.userData.magia(2.3); dice(1,2.2); }
-  if(!c.h3&&t>=8.2){ c.h3=true; dice(2,3.2); }
+  if(!c.h3&&t>=8.3){ c.h3=true; dice(2,3.2); }
 }
 function animaCosas(dt){
   chispa=0; animaSueltas(dt);
   for(const c of cosas){
     if(c.t<0) continue;
     c.t+=dt; const fin=c.t>(c.dura||1.8), rebote=fin?0:Math.exp(-c.t*4)*Math.cos(c.t*16), meneo=fin?0:Math.exp(-c.t*3)*Math.sin(c.t*18);
-    if(c.n==='moño'){ if(c.cae) animaMono(c,fin); else { mono.scale.setScalar(1.12*(1+.16*rebote)); mono.rotation.z=.10+.22*meneo; } }
+    if(c.n==='moño'){ if(c.cae) animaMono(c,fin,dt); else { mono.scale.setScalar(1.12*(1+.16*rebote)); mono.rotation.z=.10+.22*meneo; } }
     else if(c.n==='arbol'){ arbol.rotation.z=.03*meneo; chispa=fin?0:Math.exp(-c.t*2); }
     else if(c.n==='nevado') animaNevado(c,fin);
     else if(c.n==='bolsa'){ c.b.scale.set(1+.10*rebote,1-.16*rebote,1+.10*rebote); c.b.rotation.z=.12*meneo; }
@@ -1564,7 +1613,7 @@ function animaCosas(dt){
   }
 }
 function reaccionar(c){
-  if(c.n==='moño'){ if(c.cae) return; if(c.aviso){ c.aviso=false; c.cae=true; c.t=0; c.dura=9.0; c.h1=c.h2=c.h3=false; proximaFrase=10; return; } }
+  if(c.n==='moño'){ if(c.cae) return; if(c.aviso){ c.aviso=false; c.cae=true; c.t=0; c.dura=9.2; c.h1=c.h2=c.h3=false; proximaFrase=10; return; } }
   c.t=0;
   let lista=FRASES.toques[c.n]||[], i=c.turno++%Math.max(1,lista.length);
   if(c.n==='farol'){ const f=c.f; f.prendido=!f.prendido; f.h.visible=f.prendido; if(f.l) f.l.intensity=f.prendido?9:0; i=f.prendido?1:0; }
