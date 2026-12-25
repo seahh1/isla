@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="c6f5704efa"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
+<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="9b123a9cd1"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
@@ -9,7 +9,7 @@
 <title>Una carta para ti</title>
 <script>
 // Lo único que hay que cambiar para personalizar la carta.
-const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido"],"bolsa":["Esas son para ti","No se vale abrirlas antes de tiempo"]},"cancion":"luces","cifrado":"qlbC9SlejKZHg7OFQLESjsVTRZAgNgBUiKxJrOu3AH6kbTcm1XJH_JCrVi8f3Lxh7zWIWvJKz_8NbrHe8pATifXNxAGZZjLxmefPt9b5SYDy5vm69s9zqK9kXUYUZVpXKoFt3hk-bTpRMWreKGWhS6E2jORk7nxLwC_DtnldvnJ30XHsF8sor5YJJ68nb2BDatC-3wz8Kqe4Eotlk6yuE5VdFllsVBNQga1rRkv2lD2PLRaGJjPgYtfFMT0BiNY_4X5ESMxeDyB63BEt9gP1ce4jzra7bf5XVwxfkCsdh3VelyktMJbDprtae7inaSdYMcKOXIq3oZUw3k0bTL47sS4"};
+const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido"],"bolsa":["Esas son para ti","No se vale abrirlas antes de tiempo"]},"cancion":"luces","cifrado":"lH-dujx9J4I1x_d51h8dZbvvpxejRgIk2_hCPwq4kXzJwwAVDMLaf-3aM1_LuLkCtTgi1-U1ME5Nc0xqhE1lkJ4vKt6DmU5tJLhsw_FKp7Xmsx0NgL9ZDRnpOeHeDWxXt6YpkG1S3KEkxp10BECJciXE9knMsxDL1Ab_C36E52KIdGPIM-1_uG-5MFxcur74u3hK8zhl9Y2lUIFTaJCh0ok66AP6rGz4aOqu3tjPM6soeCDLiDsmTKfpQu74KICpavu1bg4v_PDYvoLawfqmH3Nt6pGof7dABb37sn5gv6mSzEo7rx9k7sAM17F0N-xEIgs6HkJ-BYPa68M9DjltUu8"};
 </script>
 <style>
 *{box-sizing:border-box;margin:0}
@@ -210,8 +210,9 @@ function escribirCarta() {
     carta.append(a);
   }
   const ir = document.createElement("button");
-  ir.className = "ir"; ir.textContent = "Ver la isla";
-  ir.onclick = e => { e.stopPropagation(); terminar(letras); ponerVista(false); verIsla(true); };
+  // Al cerrar la carta, la cámara regresa de cerca con el muñequito
+  ir.className = "ir"; ir.textContent = "Cerrar carta";
+  ir.onclick = e => { e.stopPropagation(); terminar(letras); ponerVista(true); verIsla(true); };
   carta.append(ir);
   return letras;
 }
