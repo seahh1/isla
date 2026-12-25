@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="f3643eff2e"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
+<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="3a4d4878c4"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#04090d">
 <title>Una carta para ti</title>
 <script>
-const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","posdata":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"moñoSeCae":["¡Te dije que no lo jalaras!","A ver, tantita magia...","Listo. Ya no le muevas, ¿eh?"],"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo","No lo jales, que se desamarra","Si se cae, me aplasta","Me tardé más en el moño que en todo lo demás","Dicen que está chueco, yo lo veo bien","El tuyo quedó más bonito, ya sé","No alcanzo a acomodarlo, estoy muy chaparro","Con ese moño hasta yo parezco regalo","Lo amarré yo solito, ¿eh?"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido","No lo piques, que se enoja","Ese mono trae algo contra mí","Ni lo voltees a ver, se crece"],"bolazo":["¿Nunca te han puesto una verguiza {hora}?","¡Órale! ¿Y yo qué te hice?","Síguele y te pongo al sol","A la otra te quito la zanahoria","Te salvas porque es Navidad","¡En la cara no, que me tardé en peinarme!","Ya estuvo, mono, te voy a derretir"],"bolsa":["Esas son para ti","Tal vez no son libros, pero te van a gustar","No se vale abrirlas antes de tiempo"],"isla":["¡Ey, está temblando!","No le piques ahí abajo","¡Se va a caer todo!","Una más y nos vamos todos para abajo"],"islaSeCae":["¡Te dijeeee!","¡Jo, jo, jo!","Gracias, Santa. Y tú, ya no me tumbes la isla"]},"cancion":"luces","cifrado":"HcQRFTmqinkfU4KEmh_THrMhu-9sXpiW9wdmC268isU6gl0IGyxteENxOgs50NoBEuxINj5ZmznekIckR2fEjYdFAZMiX9opqddiJlCcDay1csbv43psFGh30hrgzkvwqbmPSPieYYw-fo-mcxpO70Ua6VdlXiNZm5t8IzhELSepMWF6RpsvUq0-g9pBU-dsoZThO7e7BHvufOE2b2Ypo2LG6jSkGyD4p8UkaOJF3jdR6aoGoMd7M6Tb55R-MoMN4oyM_j2W91GSAQJ5hkw90UM2QiyaWGS_xvK2sFQzesvAstaQSWrHtA4Hg8pN3ALt7-F9HpEzmXWz2mabPGigRiLWQ8dFRtT54eKTBCiA0ApFUkk5pmP071RXwKO7EHigHw"};
+const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","posdata":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"moñoSeCae":["¡Te dije que no lo jalaras!","A ver, tantita magia...","Listo. Ya no le muevas, ¿eh?"],"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo","No lo jales, que se desamarra","Si se cae, me aplasta","Me tardé más en el moño que en todo lo demás","Dicen que está chueco, yo lo veo bien","El tuyo quedó más bonito, ya sé","No alcanzo a acomodarlo, estoy muy chaparro","Con ese moño hasta yo parezco regalo","Lo amarré yo solito, ¿eh?"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido","No lo piques, que se enoja","Ese mono trae algo contra mí","Ni lo voltees a ver, se crece"],"bolazo":["¿Nunca te han puesto una verguiza {hora}?","¡Órale! ¿Y yo qué te hice?","Síguele y te pongo al sol","A la otra te quito la zanahoria","Te salvas porque es Navidad","¡En la cara no, que me tardé en peinarme!","Ya estuvo, mono, te voy a derretir"],"bolsa":["Esas son para ti","Tal vez no son libros, pero te van a gustar","No se vale abrirlas antes de tiempo"],"isla":["¡Ey, está temblando!","No le piques ahí abajo","¡Se va a caer todo!","Una más y nos vamos todos para abajo"],"islaSeCae":["¡Te dijeeee!","¡Jo, jo, jo!","Gracias, Santa. Y tú, ya no me tumbes la isla"]},"cancion":"luces","cifrado":"EELySM0NPbP1kERgcShn7GvEITkPEDqZZ4n4AbmFeLubEPmaMMA4LqABbJXTujHe9wZFrAl7S7mP_MWXZE_-4gsI6L6TzAwwza9d3hZ4Y2Ys1_4O8hdfteMI8r5P_mrX8gMyrtyXQmaiEWSd7smBOjEkIq90wWrZecG1UFETY7-JKFyjuMNiQZHqAjMxFpqeXZMSBgMaBm8UG0072VR2FKGy6SHar7d2ySxI5FxeWq-XJ2ld-5gQb8q0-RSiR1xK8_SvFSHpXOL6tesdZPbmWvbRnS5S5us0QZIAHXzaPHw4O4Ii7vI-E97_qgv9nNQW_4xY2RbvT9ynjx7AQDDvtVSda1l-lde3xy8FkcW4tFCt1jYUu6njiigCwxfaSg_sGQ"};
 </script>
 <style>
 *{box-sizing:border-box;margin:0}
@@ -1304,7 +1304,7 @@ function munequito(){
   let t=0, parpadeo=2, cerrado=0, ap=-1, habla=0, miraA=0, miraT=-1, miraDura=0, magT=-1, magDura=0;
   const suave=(x,a,b)=>T.MathUtils.smoothstep(x,a,b);
   const sobre=new T.Object3D(); { const a=pivote('mano'); sobre.position.set(centroSobre[0]-a[0],centroSobre[1]-a[1],centroSobre[2]-a[2]); nodo('mano').add(sobre); }
-  G.userData={ zona, sobre, habla(seg){ habla=seg; }, toca(){ ap=0; },
+  G.userData={ zona, sobre, cabeza:N.cabeza, habla(seg){ habla=seg; }, toca(){ ap=0; },
     mira(angulo,dura){ miraA=T.MathUtils.clamp(angulo,-1.2,1.2); miraT=0; miraDura=dura; },
     magia(dura){ magT=0; magDura=dura; },
     conSobre(si){ delSobre.forEach(m=>m.visible=si); },
@@ -1601,10 +1601,22 @@ function animaSueltas(dt){
   }
 }
 const bolaNieve=new T.Mesh(new T.SphereGeometry(.17,14,10),nieve); bolaNieve.visible=false; mundo.add(bolaNieve);
+const plasta=new T.Group(), cara=new T.Vector3(), nuca=new T.Vector3();
+{ const w=new Workshop(); w.oval('plasta',nieve,[0,0,0],[.30,.27,.16],[0,0,0],14); for(let i=0;i<6;i++){ const a=i*1.05+.3, r=.2+.05*(i%2); w.oval('grumo',nieve,[Math.cos(a)*r,Math.sin(a)*r*.9,.01],[.13,.12,.09],[0,0,0],10); } plasta.add(w.build('nieve en la cara')); plasta.visible=false; monito.userData.cabeza.add(plasta); }
+const migajas=Array.from({length:12},()=>{ const m=new T.Mesh(new T.SphereGeometry(.07,8,6),nieve); m.visible=false; m.userData={p:new T.Vector3(),v:new T.Vector3()}; mundo.add(m); return m; });
+function enLaCara(){ monito.updateWorldMatrix(true,true); monito.userData.cabeza.localToWorld(nuca.set(0,.51,0)); return monito.userData.cabeza.localToWorld(cara.set(0,.49,.60)); }
+function animaPlasta(t){
+  const e=t-2.4, ver=e>=0&&e<2.3; plasta.visible=ver;
+  if(ver){ const escurre=suave(e,1.2,1.75), cae=Math.max(0,e-1.75), k=(.35+.65*suave(e,0,.1))*(1+.12*Math.exp(-e*7)*Math.cos(e*25))*(1-suave(e,2.0,2.3));
+    plasta.position.set(0,.49-.22*escurre-6*cae*cae,.57+.5*cae); plasta.scale.set(k,k*(1+.25*escurre),k); }
+  for(const m of migajas){ const a=e<1.75?e:e-1.75, vive=e>=0&&a<.8; m.visible=vive; if(!vive) continue;
+    if(e>=1.75&&!m.userData.cayo){ m.userData.cayo=true; monito.userData.cabeza.localToWorld(m.userData.p.set((Math.random()-.5)*.5,.25+(Math.random()-.5)*.2,.55)); m.userData.v.set((Math.random()-.5)*.6,.3*Math.random(),(Math.random()-.5)*.6); }
+    const p=m.userData.p, v=m.userData.v; m.position.set(p.x+v.x*a,p.y+v.y*a-3.6*a*a,p.z+v.z*a); m.scale.setScalar(1-suave(a,.5,.8)); }
+}
 const enMedio=(t,a,b,c,d)=>suave(t,a,b)*(1-suave(t,c,d)), puntaBrazo=new T.Vector3();
 function animaNevado(c,fin){
   const t=c.t, mu=monito.position, hacia=Math.atan2(mu.x-NEV.x,mu.z-NEV.z)-NEV.giro;
-  if(fin){ nevado.rotation.set(0,NEV.giro,0); nevado.position.y=0; nevado.scale.set(1,1,1); brazoNieve.rotation.set(0,0,0); bolaNieve.visible=false; return; }
+  if(fin){ nevado.rotation.set(0,NEV.giro,0); nevado.position.y=0; nevado.scale.set(1,1,1); brazoNieve.rotation.set(0,0,0); bolaNieve.visible=false; plasta.visible=false; migajas.forEach(m=>m.visible=false); return; }
   const risa=t>2.55?enMedio(t,2.55,2.7,3.9,4.4):0, tr=t-2.55;
   const agacha=enMedio(t,0,.10,.14,.24)+.6*enMedio(t,1.0,1.4,1.58,1.68), salto=t>.14&&t<.66?Math.sin(Math.PI*(t-.14)/.52):0;
   const brinco=.42*salto+.26*risa*Math.abs(Math.sin(tr*7.5)), alto=1-.11*agacha+.08*salto+.06*risa*Math.sin(tr*15);
@@ -1614,8 +1626,9 @@ function animaNevado(c,fin){
   if(!c.miro&&t>=.85){ c.miro=true; monito.userData.mira(Math.atan2(NEV.x-mu.x,NEV.z-mu.z)-monito.rotation.y,4.3); }
   const enMano=t>=1.05&&t<1.70, vuela=t>=1.70&&t<2.4; bolaNieve.visible=enMano||vuela;
   if(enMano||(vuela&&!c.desde)){ nevado.updateWorldMatrix(true,true); puntaBrazo.set(.66,.50,.14); brazoNieve.localToWorld(puntaBrazo); if(enMano) bolaNieve.position.copy(puntaBrazo); else c.desde=puntaBrazo.clone(); }
-  if(vuela){ const u=(t-1.70)/.7, d=c.desde; bolaNieve.position.set(d.x+(mu.x-d.x)*u,d.y+(1.95-d.y)*u+.75*Math.sin(Math.PI*u),d.z+(mu.z-d.z)*u); }
-  if(!c.dio&&t>=2.4){ c.dio=true; monito.userData.toca(); const l=FRASES.toques.bolazo||[], texto=l[(c.turno-1)%Math.max(1,l.length)];
+  if(vuela){ const u=(t-1.70)/.7, d=c.desde, a=enLaCara(); bolaNieve.position.set(d.x+(a.x-d.x)*u,d.y+(a.y-d.y)*u+.75*Math.sin(Math.PI*u),d.z+(a.z-d.z)*u); }
+  animaPlasta(t);
+  if(!c.dio&&t>=2.4){ c.dio=true; const a=enLaCara(); for(const m of migajas){ m.userData.cayo=false; m.userData.p.copy(a); m.userData.v.subVectors(a,nuca).normalize().multiplyScalar(.8+1.6*Math.random()); m.userData.v.x+=(Math.random()-.5)*2.6; m.userData.v.y+=.6+1.8*Math.random(); m.userData.v.z+=(Math.random()-.5)*2.6; } monito.userData.toca(); const l=FRASES.toques.bolazo||[], texto=alAzar('bolazo',l);
     if(texto){ const f=new Date(), h=f.getHours()%12||12, hora=(h===1?"a la ":"a las ")+h+":"+String(f.getMinutes()).padStart(2,"0"); decir(texto.replace("{hora}",hora),3.4); proximaFrase=6.5; } }
 }
 const MONO0={p:mono.position.clone(),r:mono.rotation.clone(),s:1.12}, CAIDA=new T.Vector3(-.66/ESC,.07,4.35/ESC);
@@ -1705,31 +1718,63 @@ function mueve(t,d,r){
 }
 const cuerpos=[[arbol,0,0],...bolsas.map(b=>[b,b.position.x,b.position.z]),[nevado,NEV.x,NEV.z],...faroles.map(f=>[f.g,f.x,f.z])].map(([o,x,z],i)=>{ const h=Math.hypot(x,z)||1; return {o,p:o.position.clone(),r:o.rotation.clone(),d:Math.min(1,Math.hypot(x,z/.84)/6.7),al:(i*.37+.21)%1,ux:x/h,uz:z/h}; });
 const CASA={p:monito.position.clone(),ry:monito.rotation.y,ux:.88/Math.hypot(.88,3.12),uz:3.12/Math.hypot(.88,3.12)}, sombra=monito.getObjectByName('sombra');
-const trineo=new T.Group(), patas=[]; trineo.rotation.order='YZX'; trineo.scale.setScalar(.9); trineo.visible=false; mundo.add(trineo);
+const trineo=new T.Group(), reno=new T.Group(), patas=[]; trineo.rotation.order='YZX'; trineo.scale.setScalar(.9); trineo.visible=false; reno.position.set(4.9,0,0); trineo.add(reno); mundo.add(trineo);
 {
-  const w=new Workshop(), s=new Workshop(), piel=pbr('#e9b995',.7), cafe=pbr('#8a5a34',.8), claro=pbr('#c9a377',.8), tela=pbr('#b3262b',.6,.05), X=.6;
-  const nariz=new T.MeshStandardMaterial({color:'#ff3b24',emissive:'#ff2a12',emissiveIntensity:2.2,roughness:.4});
-  w.box('caja',tela,[-.1,.55,0],[3.0,.75,1.3],[0,0,0],.14); w.box('respaldo',tela,[-1.55,1.2,0],[.3,1.3,1.3],[0,0,.14],.12); w.box('frente',tela,[1.42,.98,0],[.28,1.0,1.3],[0,0,-.35],.12);
+  const w=new Workshop(), s=new Workshop(), r=new Workshop(), v3=(x,y,z=0)=>new T.Vector3(x,y,z);
+  const laca=pbr('#a3181f',.4,.15), tela=pbr('#b3262b',.7), pelo=pbr('#f3efe8',.95), piel=pbr('#e9b995',.7), mejilla=pbr('#e58f86',.7), cafe=pbr('#8a5a34',.85), claro=pbr('#d8b98a',.85), hueso=pbr('#cdb48a',.7), cuero=pbr('#2a1c14',.6), cojin=pbr('#1f5a44',.8);
+  const nariz=new T.MeshStandardMaterial({color:'#ff3b24',emissive:'#ff2a12',emissiveIntensity:2.2,roughness:.4}); tela.side=T.DoubleSide;
+  const tubo=(k,n,m,pts,g,seg=20)=>k.part(n,new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(p=>v3(...p))),seg,g,8),m,[0,0,0]);
+  const aro=(k,n,m,p,rad,g,inclina)=>{ const a=new T.TorusGeometry(rad,g,10,28); a.rotateY(Math.PI/2); a.rotateZ(inclina); return k.part(n,a,m,p); };
+  const P=[[-1.75,.38],[-.8,.32],[.4,.32],[1.3,.36],[1.95,.6],[2.2,1.05],[2.1,1.45],[1.85,1.55],[1.72,1.38],[1.55,1.1],[1.0,.95],[.2,.98],[-.6,1.2],[-1.2,1.65],[-1.65,2.05],[-2.0,2.15],[-2.15,1.95],[-2.0,1.5],[-1.9,.9]];
+  const silueta=new T.Shape(new T.CatmullRomCurve3(P.map(p=>v3(...p)),true).getPoints(140).map(p=>new T.Vector2(p.x,p.y)));
   for(const q of [-1,1]){
-    w.box('filo',oro,[-.1,.95,q*.66],[3.0,.07,.05]);
-    w.part('patín',new T.TubeGeometry(new T.CatmullRomCurve3([[-1.9,.02],[-.6,0],[1.2,0],[1.9,.18],[2.15,.6],[1.95,.95]].map(([x,y])=>new T.Vector3(x,y,q*.55))),24,.055,6),oro,[0,0,0]);
-    for(const x of [-1.1,.9]) w.rod('pie',oro,[x,0,q*.55],[x,.3,q*.5],.04,6);
-    w.rod('rienda',madera,[1.35,1.68,q*.43],[4.25+X,1.6,q*.2],.02,5);
-    w.oval('ojo',carbon,[5.22+X,2.27,q*.2],[.04,.05,.035],[0,0,0],8); w.oval('oreja',cafe,[4.9+X,2.36,q*.27],[.1,.07,.16],[q*.5,0,0],8);
-    w.rod('cuerno',claro,[4.98+X,2.36,q*.12],[4.85+X,2.9,q*.34],.04,6); w.rod('cuerno',claro,[4.9+X,2.68,q*.25],[5.15+X,2.95,q*.36],.035,6);
-    w.rod('cuerno',claro,[4.85+X,2.9,q*.34],[4.65+X,3.15,q*.42],.03,6); w.rod('cuerno',claro,[4.87+X,2.82,q*.31],[5.0+X,3.2,q*.5],.03,6);
-    s.rod('brazo',tela,[.1,.85,q*.5],[.6,.6,q*.32],.13,8); s.oval('guante',carbon,[.63,.58,q*.32],[.13,.12,.12],[0,0,0],10);
-    s.oval('ojo',carbon,[.35,1.43,q*.12],[.03,.04,.035],[0,0,0],8);
+    w.part('costado',new T.ExtrudeGeometry(silueta,{depth:.08,bevelEnabled:true,bevelThickness:.025,bevelSize:.025,bevelSegments:2,curveSegments:8}),laca,[0,0,q*.62-.04]);
+    tubo(w,'moldura',oro,P.slice(4,17).map(([x,y])=>[x,y,q*.71]),.04,56);
+    tubo(w,'patín',oro,[[-2.3,.3],[-2.0,.05],[-.5,0],[1.4,0],[2.2,.12],[2.65,.5],[2.7,.95],[2.45,1.2],[2.25,1.05]].map(([x,y])=>[x,y,q*.5]),.05,56);
+    w.oval('remate',oro,[2.25,1.05,q*.5],[.09,.09,.09],[0,0,0],10); w.oval('remate',oro,[-2.3,.3,q*.5],[.07,.07,.07],[0,0,0],8);
+    for(const x of [-1.3,0,1.2]) w.rod('soporte',oro,[x,.02,q*.5],[x,.38,q*.58],.035,6);
+    w.rod('tiro',oro,[2.2,.62,q*.56],[4.8,1.22,q*.47],.025,6);
+    tubo(w,'rienda',cuero,[[1.43,1.71,q*.55],[3.2,1.4,q*.5],[5.15,1.62,q*.42]],.018,16);
   }
-  w.oval('lomo',cafe,[4.0+X,1.25,0],[.85,.45,.42],[0,0,0],16); w.oval('pecho',claro,[4.5+X,1.12,0],[.35,.36,.34]); w.rod('cuello',cafe,[4.55+X,1.45,0],[4.95+X,2.0,0],.2,10);
-  w.oval('cabeza',cafe,[5.08+X,2.15,0],[.36,.27,.26],[0,0,-.15],14); w.oval('hocico',claro,[5.38+X,2.06,0],[.2,.16,.17]); w.oval('nariz',nariz,[5.58+X,2.10,0],[.1,.1,.1],[0,0,0],10);
-  w.oval('cola',nieve,[3.15+X,1.4,0],[.14,.12,.12]); w.drum('collar',tela,[4.68+X,1.62,0],.24,.24,.1,[0,0,-.63],12); w.oval('cascabel',oro,[4.86+X,1.45,0],[.08,.08,.08],[0,0,0],8);
-  s.oval('cuerpo',tela,[0,.55,0],[.55,.68,.6],[0,0,0],18); s.ring('cinturón',carbon,[0,.4,0],.56,.07,[Math.PI/2,0,0],24); s.oval('hebilla',oro,[.56,.4,0],[.05,.09,.11],[0,0,0],8);
-  s.oval('cabeza',piel,[.07,1.32,0],[.33,.33,.33],[0,0,0],16); s.oval('barba',nieve,[.21,1.15,0],[.3,.36,.32],[0,0,0],14); s.oval('bigote',nieve,[.37,1.26,0],[.1,.07,.2],[0,0,0],10);
-  s.oval('nariz',pbr('#e39a86',.6),[.41,1.34,0],[.06,.06,.06],[0,0,0],8); s.ring('orilla',nieve,[.05,1.55,0],.30,.09,[Math.PI/2,0,0],20);
-  s.drum('gorro',tela,[-.05,1.88,0],.04,.30,.62,[0,0,.35],16); s.oval('pompón',nieve,[-.18,2.20,0],[.12,.12,.12],[0,0,0],10);
-  const santa=s.build('santa'); santa.position.set(.5,.9,0); santa.scale.setScalar(1.35); trineo.add(w.build('trineo'),santa);
-  for(const [x,f] of [[4.5+X,0],[3.5+X,Math.PI]]) for(const q of [-1,1]){ const p=new Workshop(); p.rod('pata',cafe,[0,0,0],[0,-.8,0],.085,8); p.oval('pezuña',carbon,[0,-.86,0],[.11,.09,.1],[0,0,0],8); const g=p.build('pata'); g.position.set(x,1.0,q*.2); g.userData.f=f+(q>0?.9:0); trineo.add(g); patas.push(g); }
+  w.box('piso',laca,[-.1,.42,0],[3.5,.1,1.2]); w.box('tablero',laca,[1.72,.85,0],[.1,.9,1.2],[0,0,-.25]); w.box('respaldo',laca,[-1.85,1.3,0],[.1,1.5,1.2],[0,0,.12]);
+  w.box('asiento',cojin,[.5,.62,0],[1.0,.3,1.14],[0,0,0],.08);
+  s.part('abrigo',lathe([[0,0],[.5,0],[.62,.12],[.66,.4],[.6,.7],[.46,.93],[.3,1.06],[0,1.1]],28),tela,[0,0,0]);
+  aro(s,'orilla',pelo,[0,.1,0],.6,.11,Math.PI/2); aro(s,'cinturón',cuero,[0,.45,0],.655,.06,Math.PI/2); aro(s,'cuello',pelo,[0,1.0,0],.37,.12,Math.PI/2);
+  s.oval('pechera',pelo,[.6,.7,0],[.1,.3,.12],[0,0,.25],10);
+  s.box('hebilla',oro,[.7,.45,0],[.06,.2,.24],[0,0,0],.02); s.box('hebilla',cuero,[.72,.45,0],[.05,.1,.13]);
+  s.oval('cabeza',piel,[.05,1.4,0],[.36,.36,.36],[0,0,0],20);
+  s.oval('barba',pelo,[.2,1.13,0],[.3,.38,.37],[0,0,0],16); s.oval('barba',pelo,[.28,.9,0],[.18,.2,.21],[0,0,0],12);
+  for(const q of [-1,1]){
+    s.oval('patilla',pelo,[.1,1.27,q*.27],[.2,.25,.16],[0,0,0],12); s.oval('bigote',pelo,[.4,1.31,q*.11],[.07,.07,.15],[q*.5,0,0],10);
+    s.oval('mejilla',mejilla,[.33,1.4,q*.2],[.07,.07,.07],[0,0,0],8); s.oval('ojo',carbon,[.385,1.5,q*.13],[.03,.045,.04],[0,0,0],8); s.oval('ceja',pelo,[.37,1.58,q*.14],[.035,.03,.08],[q*.3,0,0],8);
+    tubo(s,'manga',tela,[[0,.9,q*.45],[.28,.66,q*.6],[.6,.72,q*.44]],.14,12); aro(s,'puño',pelo,[.58,.72,q*.44],.13,.06,.1); s.oval('guante',cuero,[.7,.74,q*.43],[.13,.12,.12],[0,0,0],10);
+  }
+  s.oval('nariz',mejilla,[.42,1.41,0],[.07,.065,.07],[0,0,0],10);
+  aro(s,'banda',pelo,[.03,1.64,0],.33,.1,Math.PI/2-.12);
+  s.part('gorro',superficie(14,18,(u,k)=>{ const x=-.02-.5*u*u, y=1.66+.62*u-.42*u*u, dx=-u, dy=.62-.84*u, h=Math.hypot(dx,dy), g=.31*Math.pow(1-u,.75)+.035, a=k*TAU; return [x-dy/h*g*Math.cos(a),y+dx/h*g*Math.cos(a),g*Math.sin(a)]; }),tela,[0,0,0]);
+  s.oval('borla',pelo,[-.56,1.84,0],[.13,.13,.13],[0,0,0],12);
+  const santa=s.build('santa'); santa.position.set(.55,.75,0); santa.scale.setScalar(1.3); trineo.add(w.build('trineo'),santa);
+  r.oval('lomo',cafe,[0,1.3,0],[.8,.44,.4],[0,0,0],20); r.oval('pecho',cafe,[.45,1.32,0],[.48,.48,.42],[0,0,0],18); r.oval('anca',cafe,[-.5,1.36,0],[.46,.46,.41],[0,0,0],18);
+  r.oval('panza',claro,[0,1.08,0],[.62,.26,.3],[0,0,0],14); r.oval('pechera',claro,[.8,1.2,0],[.24,.34,.3],[0,0,.2],14);
+  tubo(r,'cuello',cafe,[[.5,1.4,0],[.85,1.75,0],[1.12,2.15,0]],.21,10);
+  r.oval('cabeza',cafe,[1.2,2.28,0],[.3,.27,.26],[0,0,0],16); r.oval('hocico',cafe,[1.52,2.17,0],[.27,.18,.19],[0,0,-.25],14); r.oval('morro',claro,[1.7,2.1,0],[.15,.14,.16],[0,0,0],12); r.oval('nariz',nariz,[1.85,2.14,0],[.105,.1,.105],[0,0,0],12);
+  r.oval('cola',pelo,[-.93,1.52,0],[.12,.17,.12],[0,0,.5],10);
+  aro(r,'arnés',tela,[.38,1.32,0],.5,.05,0); aro(r,'collar',tela,[.74,1.62,0],.27,.05,.94);
+  r.oval('cascabel',oro,[.38,.82,0],[.08,.08,.08],[0,0,0],10); r.oval('cascabel',oro,[.95,1.48,0],[.08,.08,.08],[0,0,0],10);
+  for(const q of [-1,1]){
+    r.oval('cascabel',oro,[.38,1.2,q*.5],[.06,.06,.06],[0,0,0],8);
+    r.oval('ojo',carbon,[1.4,2.37,q*.2],[.05,.06,.04],[0,0,0],10); r.oval('brillo',pelo,[1.43,2.39,q*.228],[.018,.018,.012],[0,0,0],6);
+    r.oval('oreja',cafe,[1.02,2.46,q*.3],[.07,.15,.1],[q*.7,0,.3],10);
+    tubo(r,'cuerno',hueso,[[1.1,2.5,q*.13],[.98,2.85,q*.3],[1.03,3.2,q*.42],[1.25,3.45,q*.47]],.042,16);
+    tubo(r,'punta',hueso,[[.98,2.85,q*.3],[1.15,2.92,q*.34],[1.3,3.05,q*.36]],.034,8); tubo(r,'punta',hueso,[[1.01,3.08,q*.39],[.85,3.2,q*.46],[.78,3.4,q*.52]],.032,8); tubo(r,'punta',hueso,[[1.08,3.28,q*.44],[1.0,3.45,q*.52],[1.02,3.62,q*.56]],.03,8);
+  }
+  reno.add(r.build('reno'));
+  for(const [x,f] of [[.5,0],[-.5,2.4]]) for(const q of [-1,1]){
+    const a=new Workshop(), b=new Workshop();
+    a.oval('muslo',cafe,[0,-.2,0],[.15,.34,.13],[0,0,0],12);
+    b.rod('caña',cafe,[0,.04,0],[0,-.46,0],.065,8); b.oval('menudillo',claro,[0,-.44,0],[.085,.08,.085],[0,0,0],8); b.drum('pezuña',carbon,[0,-.55,0],.085,.1,.14,[0,0,0],10);
+    const cadera=a.build('muslo'), rodilla=b.build('caña'); cadera.position.set(x,1.1,q*.2); rodilla.position.set(0,-.48,0); cadera.add(rodilla); cadera.userData={f:f+(q>0?.5:0),rodilla}; reno.add(cadera); patas.push(cadera);
+  }
 }
 function animaDerrumbe(c,fin){
   const t=c.t, tope=x=>Math.min(1,Math.max(0,x)), {N,D,R,U,E}=trozos;
@@ -1738,7 +1783,7 @@ function animaDerrumbe(c,fin){
     for(let i=0;i<N;i++) E.set([1,0,0,0,0],i*5); pintaTrozos();
     for(const b of cuerpos){ b.o.position.copy(b.p); b.o.rotation.copy(b.r); }
     mundo.add(monito); monito.position.copy(CASA.p); monito.rotation.set(0,CASA.ry,0); monito.scale.setScalar(1.16); monito.visible=sombra.visible=true;
-    trineo.visible=false; vida=1; derrumbe=false; c.cae=false; c.dura=0; return;
+    trineo.visible=false; brillos.m.visible=false; encuadre(); vida=1; derrumbe=false; c.cae=false; c.dura=0; return;
   }
   fuerza=Math.max(fuerza,1.5*(1-suave(t,2.3,3.4)),t>VUELVE?.3*(1-suave(t,6.6,7.4)):0);
   if(!c.firme){
@@ -1758,11 +1803,16 @@ function animaDerrumbe(c,fin){
     if(!c.dir){
       const h=Math.hypot(p.x,p.z); let x=p.z/h, z=-p.x/h; if(x*Math.cos(v.az)-z*Math.sin(v.az)<0){ x=-x; z=-z; }
       c.dir=[x,z]; trineo.visible=true; trineo.rotation.y=Math.atan2(-z,x);
-      trineo.add(monito); monito.position.set(-.95,.92,0); monito.rotation.set(0,Math.PI/2,0); monito.scale.setScalar(1.16/.9); monito.visible=true;
+      trineo.add(monito); monito.position.set(-.8,.5,0); monito.rotation.set(0,Math.PI/2,0); monito.scale.setScalar(1.16/.9); monito.visible=true;
     }
-    const w=2*(t-LLEGA)/5-1, q=28*Math.sign(w)*Math.pow(Math.abs(w),1.8)+.95*.9, [dx,dz]=c.dir;
+    const w=2*(t-LLEGA)/5-1, q=28*Math.sign(w)*Math.pow(Math.abs(w),1.8)+.8*.9, [dx,dz]=c.dir;
     trineo.position.set(p.x+dx*q,5+7*w*w+.15*Math.sin(t*5),p.z+dz*q); trineo.rotation.z=.26*Math.sign(w)*Math.pow(Math.abs(w),.2)+.03*Math.sin(t*5+1);
-    for(const g of patas) g.rotation.z=.6*Math.sin(t*12+g.userData.f);
+    for(const g of patas){ const a=t*11+g.userData.f; g.rotation.z=.75*Math.sin(a); g.userData.rodilla.rotation.z=-.35-.75*Math.max(0,Math.sin(a+1.3)); }
+    reno.position.y=.1*Math.sin(t*11+.4); reno.rotation.z=.06*Math.sin(t*11);
+    const en=(tt,o)=>{ const k=Math.max(-1,2*(tt-LLEGA)/5-1); return o.set(p.x+dx*(28*Math.sign(k)*Math.pow(Math.abs(k),1.8)+.72),5+7*k*k+.15*Math.sin(tt*5),p.z+dz*(28*Math.sign(k)*Math.pow(Math.abs(k),1.8)+.72)); };
+    brillos.m.visible=true; brillos.m.material.opacity=.9;
+    brillos.k.forEach(([a,r0,f],i)=>{ const edad=((i/70+t*.8)%1)*1.3; en(t-edad,_a); brillos.p.set([_a.x-dx*2+Math.cos(a)*.35,_a.y+.5+.3*Math.sin(f)-.9*edad*edad,_a.z-dz*2+Math.sin(a)*.35],i*3); }); brillos.m.geometry.attributes.position.needsUpdate=true;
+    if(!cerca){ encuadre(); const z=enMedio(t,LLEGA+.6,LLEGA+2,SUELTA+1.4,SUELTA+2.4); meta.dist*=1-.34*z; meta.y+=2.6*z; }
     if(!c.h1&&t>=LLEGA+1.2){ c.h1=true; dice(1,1.2,true); }
     if(t>=SUELTA){
       if(!c.desde){ mundo.attach(monito); c.desde=monito.position.clone(); c.ry=trineo.rotation.y+Math.PI/2; }
@@ -1797,9 +1847,10 @@ function reaccionar(c){
     if(c.turno>=2) tirarEsferas();
   }
   c.t=0;
-  let lista=FRASES.toques[c.n]||[], i=c.turno++%Math.max(1,lista.length);
-  if(c.n==='farol'){ const f=c.f; f.prendido=!f.prendido; f.h.visible=f.prendido; if(f.l) f.l.intensity=f.prendido?9:0; i=f.prendido?1:0; }
-  const texto=lista[i];
+  let lista=FRASES.toques[c.n]||[], texto; c.turno++;
+  if(c.n==='farol'){ const f=c.f; f.prendido=!f.prendido; f.h.visible=f.prendido; if(f.l) f.l.intensity=f.prendido?9:0; texto=lista[f.prendido?1:0]; }
+  else if(c.n==='isla') texto=c.turno>=4?lista.at(-1):alAzar('isla',lista.slice(0,-1));
+  else texto=alAzar(c.n,lista);
   if(c.n==='arbol'&&/esferas/i.test(texto||'')) tirarEsferas();
   if(c.n==='nevado'){ c.dio=false; c.miro=false; c.desde=null; }
   if(c.n==='moño'&&/desamarra/i.test(texto||'')) c.aviso=true;
@@ -1860,7 +1911,14 @@ for(const n of ['pointerup','pointercancel']) lienzo.addEventListener(n,e=>{
 
 const rayo=new T.Raycaster(), globo=document.getElementById('globo'), coronilla=new T.Vector3();
 const FRASES=typeof CARTA!=='undefined'&&CARTA.frases?{sueltas:CARTA.frases,apachurro:CARTA.apachurro,mano:CARTA.fraseMano,toques:CARTA.toques||{}}:{sueltas:[],apachurro:'',mano:'',toques:{}};
-let proximaFrase=3.5, finFrase=-1, turnoFrase=0, sueltaN=0, cerca=true, cartaVista=false;
+const mazos={};
+function alAzar(k,lista){
+  if(!lista.length) return undefined;
+  let m=mazos[k];
+  if(!m||!m.q.length){ const q=lista.map((_,i)=>i); for(let i=q.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [q[i],q[j]]=[q[j],q[i]]; } if(m&&q.length>1&&q[0]===m.u) q.push(q.shift()); m=mazos[k]={q,u:m?m.u:-1}; }
+  m.u=m.q.shift(); return lista[m.u];
+}
+let proximaFrase=3.5, finFrase=-1, turnoFrase=0, cerca=true, cartaVista=false;
 const enMano=new T.Vector3();
 function dondeMano(){
   if(Math.cos(v.az-.275)<=.3) return null;
@@ -1877,7 +1935,7 @@ function decir(texto,dura){ if(!texto) return; globo.textContent=texto; finFrase
 function ponerGlobo(dt){
   if(modo==='isla'&&FRASES.sueltas.length){ proximaFrase-=dt; if(proximaFrase<0&&reloj>finFrase){
     const pide=FRASES.mano&&!cartaVista&&turnoFrase%3===0; turnoFrase++;
-    const frase=pide?FRASES.mano:FRASES.sueltas[sueltaN++%FRASES.sueltas.length]; decir(frase,Math.max(3.6,1.6+frase.length*.075)); proximaFrase=(cartaVista?8:6)+Math.random()*4; } }
+    const frase=pide?FRASES.mano:alAzar('sueltas',FRASES.sueltas); decir(frase,Math.max(3.6,1.6+frase.length*.075)); proximaFrase=(cartaVista?8:6)+Math.random()*4; } }
   const ver=modo==='isla'&&reloj<finFrase&&Math.cos(v.az-.275)>.3;
   globo.classList.toggle('ver',ver); if(!ver) return;
   monito.updateWorldMatrix(true,false); coronilla.set(0,2.42,0).applyMatrix4(monito.matrixWorld).project(camara);
