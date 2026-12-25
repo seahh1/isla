@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="e3e34ccf70"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
+<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="ff00891a40"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#04090d">
 <title>Una carta para ti</title>
 <script>
-const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"moñoSeCae":["¡Te dije que no lo jalaras!","A ver, tantita magia...","Listo. Ya no le muevas, ¿eh?"],"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo","No lo jales, que se desamarra","Si se cae, me aplasta","Me tardé más en el moño que en todo lo demás","Dicen que está chueco, yo lo veo bien","El tuyo quedó más bonito, ya sé","No alcanzo a acomodarlo, estoy muy chaparro","Con ese moño hasta yo parezco regalo","Lo amarré yo solito, ¿eh?"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido","No lo piques, que se enoja","Ese mono trae algo contra mí","Ni lo voltees a ver, se crece"],"bolazo":["¿Nunca te han puesto una verguiza {hora}?","¡Órale! ¿Y yo qué te hice?","Síguele y te pongo al sol","A la otra te quito la zanahoria","Te salvas porque es Navidad","¡En la cara no, que me tardé en peinarme!","Ya estuvo, mono, te voy a derretir"],"bolsa":["Esas son para ti","Tal vez no son libros, pero te van a gustar","No se vale abrirlas antes de tiempo"]},"cancion":"luces","cifrado":"JnWKHzcTQQBU_sQRLKeRsqdFgzw41sR1re35KCr0r5fCeQ5KYfab9YVBzxT6gB8GYe3XmFJlD6UimBP9mqDE7KKDN8jVm5_YMb-pZsvUiSD2TBop-BHI9m9LBhBWshIkfSsNTzqrJjkDlj2gQXuy65l1ZJy5_ASiDGbutPL9TRj1jLMGbVtUOGUXhIwrxKa4Rw9PilrVzLAHZhL_HiY_wl3lNjUK2ot-83mLhKmvLNdhIyt8XqXLkzHsBvoJq3yncV2YDQ1PVoaYy9Fa1RijO_kS6Hy61S61EIEs0TUko_zfRQVhxCOPSYq7WUB0JmGbohHgiAsc0mLhHeA5KRmdb-s"};
+const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"moñoSeCae":["¡Te dije que no lo jalaras!","A ver, tantita magia...","Listo. Ya no le muevas, ¿eh?"],"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo","No lo jales, que se desamarra","Si se cae, me aplasta","Me tardé más en el moño que en todo lo demás","Dicen que está chueco, yo lo veo bien","El tuyo quedó más bonito, ya sé","No alcanzo a acomodarlo, estoy muy chaparro","Con ese moño hasta yo parezco regalo","Lo amarré yo solito, ¿eh?"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido","No lo piques, que se enoja","Ese mono trae algo contra mí","Ni lo voltees a ver, se crece"],"bolazo":["¿Nunca te han puesto una verguiza {hora}?","¡Órale! ¿Y yo qué te hice?","Síguele y te pongo al sol","A la otra te quito la zanahoria","Te salvas porque es Navidad","¡En la cara no, que me tardé en peinarme!","Ya estuvo, mono, te voy a derretir"],"bolsa":["Esas son para ti","Tal vez no son libros, pero te van a gustar","No se vale abrirlas antes de tiempo"]},"cancion":"luces","cifrado":"ncxKP1dzZJ5PxGsCvhmksKwM3cfBSo_chFf6m54iLI6gLLL4urrCWIXXzgNyM9WZnATqJ6wLWsAGRAHDgR9wE6q4Kzx6VFVJ6i4Tl0zWEEaoXsUH98wvAHUnCmat71lkqOV0Mxx15wifsvz-dMrZmWVLm9N3Lwtw0oj3TytGTsZum0jd5e1rAOcfqe9Aj0L8woF7xiJpKKrnavWn6-f-dpNRevf8CEKZNvwlHcjlXuJD1SSGinnjE4psU9diJ-i6K77orbPXRgGlDTGtJpMrQs8ohO5lkN6_89BdyRPhvMikylTnlBVt_4C4p9Kwfr5P-Z8d3_0sWXrUtZdOlZUwGlY"};
 </script>
 <style>
 *{box-sizing:border-box;margin:0}
@@ -1462,19 +1462,30 @@ function quietoListon(l){ l.fase=0; l.g.attributes.position.array.set(l.base); l
 let estorbos=null;
 function choqueListon(a,b,i){
   const piso=PISO+i*.0005;
-  if(!estorbos) estorbos=[[monito.position.x,1.9,monito.position.z,1.0],[monito.position.x,.8,monito.position.z,.65],...bolsas.map(o=>[o.position.x,.75,o.position.z,.8]),[NEV.x,1.2,NEV.z,.95]].map(v=>v.map(n=>n/ESC));
+  if(!estorbos) estorbos=[[monito.position.x,1.9,monito.position.z,.9],[monito.position.x,.8,monito.position.z,.65],...bolsas.map(o=>[o.position.x,.75,o.position.z,.8]),[NEV.x,1.2,NEV.z,.95]].map(v=>v.map(n=>n/ESC));
   for(const [cx,cy,cz,R] of estorbos){ const dx=a.x-cx, dy=a.y-cy, dz=a.z-cz, d=Math.hypot(dx,dy,dz); if(d<R&&d>1e-5){ const k=R/d; a.x=cx+dx*k; a.y=cy+dy*k; a.z=cz+dz*k; b.x+=(a.x-b.x)*.2; b.y+=(a.y-b.y)*.2; b.z+=(a.z-b.z)*.2; } }
   if(a.y<piso){ a.y=piso; b.x+=(a.x-b.x)*.5; b.z+=(a.z-b.z)*.5; }
   if(a.y<2.62){ const r=Math.hypot(a.x,a.z), R=radio(Math.max(a.y,.39))+.09;
     if(r<R){ if(r<1e-4){ a.x=Math.sin(FRENTE)*R; a.z=Math.cos(FRENTE)*R; } else { a.x*=R/r; a.z*=R/r; } b.x+=(a.x-b.x)*.12; b.y+=(a.y-b.y)*.12; b.z+=(a.z-b.z)*.12; } }
 }
-function pasoListon(l,dt,fijo){
-  const P=l.p, V=l.v, n=P.length, g=2.4*dt*dt;
-  for(let i=fijo?1:0;i<n;i++){ const a=P[i], b=V[i], x=a.x, y=a.y, z=a.z; a.x+=(x-b.x)*.985; a.y+=(y-b.y)*.985-g; a.z+=(z-b.z)*.985; b.set(x,y,z); }
+function mueveListon(l,dt,fijo){
+  const P=l.p, V=l.v, g=2.4*dt*dt;
+  for(let i=fijo?1:0;i<P.length;i++){ const a=P[i], b=V[i], x=a.x, y=a.y, z=a.z; a.x+=(x-b.x)*.985; a.y+=(y-b.y)*.985-g; a.z+=(z-b.z)*.985; b.set(x,y,z); }
+}
+function tensaListon(l,fijo){
+  const P=l.p;
+  for(let i=0;i<P.length-1;i++){ const a=P[i], b=P[i+1], dx=b.x-a.x, dy=b.y-a.y, dz=b.z-a.z, d=Math.hypot(dx,dy,dz)||1e-6, e=(d-l.largo[i]*l.estira)/d;
+    if(fijo&&i===0){ b.x-=dx*e; b.y-=dy*e; b.z-=dz*e; } else { a.x+=dx*e*.5; a.y+=dy*e*.5; a.z+=dz*e*.5; b.x-=dx*e*.5; b.y-=dy*e*.5; b.z-=dz*e*.5; } }
+}
+function chocaListon(l,fijo){ for(let i=fijo?1:0;i<l.p.length;i++) choqueListon(l.p[i],l.v[i],i); }
+function pasoListon(l,dt,fijo){ mueveListon(l,dt,fijo); for(let k=0;k<8;k++){ tensaListon(l,fijo); chocaListon(l,fijo); } }
+function pasoUnidos(dt){
+  for(const l of listones) mueveListon(l,dt,false);
   for(let k=0;k<8;k++){
-    for(let i=0;i<n-1;i++){ const a=P[i], b=P[i+1], dx=b.x-a.x, dy=b.y-a.y, dz=b.z-a.z, d=Math.hypot(dx,dy,dz)||1e-6, e=(d-l.largo[i]*l.estira)/d;
-      if(fijo&&i===0){ b.x-=dx*e; b.y-=dy*e; b.z-=dz*e; } else { a.x+=dx*e*.5; a.y+=dy*e*.5; a.z+=dz*e*.5; b.x-=dx*e*.5; b.y-=dy*e*.5; b.z-=dz*e*.5; } }
-    for(let i=fijo?1:0;i<n;i++) choqueListon(P[i],V[i],i);
+    for(const l of listones) tensaListon(l,false);
+    const a=listones[0].p[0], b=listones[1].p[0], dx=b.x-a.x, dy=b.y-a.y, dz=b.z-a.z, d=Math.hypot(dx,dy,dz)||1e-6, e=(d-.02)/d*.5;
+    a.x+=dx*e; a.y+=dy*e; a.z+=dz*e; b.x-=dx*e; b.y-=dy*e; b.z-=dz*e;
+    for(const l of listones) chocaListon(l,false);
   }
 }
 
@@ -1630,13 +1641,14 @@ function animaMono(c,fin,dt){
       if(l.fase===1){ l.fase=2; for(let k=0;k<=90;k++) l.v[k].copy(P[k]); for(let k=0;k<90;k++) l.largo[k]=P[k].distanceTo(P[k+1]); l.tenso=l.largo.reduce((a,b)=>a+b,0); }
       if(l.fase===2&&t>=2.6){ l.fase=3; for(let k=0;k<25;k++){ const r=Math.hypot(P[k].x,P[k].z)||1; l.v[k].x-=P[k].x/r*.012; l.v[k].z-=P[k].z/r*.012; } }
       l.estira=1+(Math.max(1,(l.total+.45)/l.tenso)-1)*suave(s,1.1,1.7);
-      pasoListon(l,Math.min(dt,.034),l.fase===2);
+      if(l.fase===2) pasoListon(l,Math.min(dt,.034),true);
     } else if(t<7.6){
       if(l.fase!==4){ l.fase=4; l.caido=P.map(v=>v.clone()); }
       for(let k=0;k<=90;k++){ const e=suave(tope((t-5.8-.5*k/90)/1.2),0,1), a=l.caido[k], b=C[k], arco=Math.sin(Math.PI*e), r=Math.hypot(b.x,b.z)||1; P[k].set(a.x+(b.x-a.x)*e+b.x/r*.25*arco,a.y+(b.y-a.y)*e+.15*arco,a.z+(b.z-a.z)*e+b.z/r*.25*arco); }
     } else { if(l.fase!==0) quietoListon(l); return; }
     pintaListon(l); altura+=P[45].y/2;
   });
+  if(t>=2.6&&t<5.8&&listones.every(l=>l.fase===3)){ pasoUnidos(Math.min(dt,.034)); listones.forEach(pintaListon); }
   const luz=enMedio(t,5.3,5.7,8.2,8.8); brillos.m.visible=luz>0; brillos.m.material.opacity=.95*luz;
   if(luz>0){ const alto=Math.max(.3,t<7.6?altura:2.5), cy=alto*ESC, ancho=radio(Math.max(.39,alto))*ESC+.4;
     brillos.k.forEach(([a0,r0,f,vel],i)=>{ const a=a0+t*vel, r=ancho+.5*r0*(.6+.4*Math.sin(t*3+f)); brillos.p.set([Math.cos(a)*r,cy+1.2*Math.sin(t*2.2+f),Math.sin(a)*r],i*3); }); brillos.m.geometry.attributes.position.needsUpdate=true; }
