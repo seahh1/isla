@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="0321f3de71"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
+<script>fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();if(v&&v!=="f3643eff2e"&&location.search!=="?"+v)location.replace(location.pathname+"?"+v+location.hash)}).catch(()=>{});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#04090d">
 <title>Una carta para ti</title>
 <script>
-const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"moñoSeCae":["¡Te dije que no lo jalaras!","A ver, tantita magia...","Listo. Ya no le muevas, ¿eh?"],"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo","No lo jales, que se desamarra","Si se cae, me aplasta","Me tardé más en el moño que en todo lo demás","Dicen que está chueco, yo lo veo bien","El tuyo quedó más bonito, ya sé","No alcanzo a acomodarlo, estoy muy chaparro","Con ese moño hasta yo parezco regalo","Lo amarré yo solito, ¿eh?"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido","No lo piques, que se enoja","Ese mono trae algo contra mí","Ni lo voltees a ver, se crece"],"bolazo":["¿Nunca te han puesto una verguiza {hora}?","¡Órale! ¿Y yo qué te hice?","Síguele y te pongo al sol","A la otra te quito la zanahoria","Te salvas porque es Navidad","¡En la cara no, que me tardé en peinarme!","Ya estuvo, mono, te voy a derretir"],"bolsa":["Esas son para ti","Tal vez no son libros, pero te van a gustar","No se vale abrirlas antes de tiempo"],"isla":["¡Ey, está temblando!","No le piques ahí abajo","¡Se va a caer todo!","Una más y nos vamos todos para abajo"],"islaSeCae":["¡Te dijeeee!","¡Jo, jo, jo!","Gracias, Santa. Y tú, ya no me tumbes la isla"]},"cancion":"luces","cifrado":"ZZsYZWnv39wMZ8NHSDTtv7fZBSWTyrQnhibVR9V7p1E-aK0A0b_eExcJDULkOQHRuAWjMOxv0CvzPAfpoOSHLglgqEmRYvewpBwqXk9CJWhlIPa0Zu1sbrYLJVUhwYKBxd44JiFOVMU_DXC15R54sMiTYMa3DVdGlAI51dnE3Kmqkce1CPheU6d5cfv4alamuV0WcauYt690EovpFBE5RGesKgmjGHedNAIN1J6X-nUeVBTNyqwvYrssQTSipiN1-YjtY2_S6r3HoMoNdVlS0kesjS6y0H20ETmMG28YOSs3khZcBsy9UCy4Knr5cKVsZRaPI2BrOhAi00Bilu-qNXo"};
+const CARTA = {"para":"","saludo":"","parrafos":[],"cierre":"Feliz Navidad","firma":"","posdata":"","regalo":null,"audio":"cancion.mp3","audioDesde":1.5,"youtube":"","fraseMano":"¡Toca mi mano, te tengo un recado!","frases":["¡Feliz Navidad!","El árbol te lo copié, ni modo","Hace frío acá arriba","Las bolsas son para ti","No me vayas a apachurrar, ¿eh?","Y el moño también te lo copié","El mono de nieve no deja de verme","Se me está congelando la nariz","No soy Santa, pero traigo regalos","Este suéter pica","Sí, así de cabezón salí","Llevo horas aquí parado esperándote","Atrás del árbol no hay nada, no busques","Me tardé un buen en peinarme","Aquí arriba no hay señal","Si me miras mucho me pongo nervioso","Pícale a Ver isla, está chida","Ya me cansé de estar parado","Súbele a la música","No me dejes aquí toda la noche"],"apachurro":"¡Ora, me apachurras, mosca!","toques":{"moñoSeCae":["¡Te dije que no lo jalaras!","A ver, tantita magia...","Listo. Ya no le muevas, ¿eh?"],"arbol":["El árbol te lo copié, ni modo","¡No lo muevas, se caen las esferas!","Sí, está igualito al tuyo"],"moño":["Y el moño también te lo copié","Ese moño está más grande que yo","No lo jales, que se desamarra","Si se cae, me aplasta","Me tardé más en el moño que en todo lo demás","Dicen que está chueco, yo lo veo bien","El tuyo quedó más bonito, ya sé","No alcanzo a acomodarlo, estoy muy chaparro","Con ese moño hasta yo parezco regalo","Lo amarré yo solito, ¿eh?"],"farol":["¡Ey, no apagues la luz!","Ah, ya, gracias"],"nevado":["Déjalo, ese mono me cae gordo","No le hagas caso, es bien presumido","No lo piques, que se enoja","Ese mono trae algo contra mí","Ni lo voltees a ver, se crece"],"bolazo":["¿Nunca te han puesto una verguiza {hora}?","¡Órale! ¿Y yo qué te hice?","Síguele y te pongo al sol","A la otra te quito la zanahoria","Te salvas porque es Navidad","¡En la cara no, que me tardé en peinarme!","Ya estuvo, mono, te voy a derretir"],"bolsa":["Esas son para ti","Tal vez no son libros, pero te van a gustar","No se vale abrirlas antes de tiempo"],"isla":["¡Ey, está temblando!","No le piques ahí abajo","¡Se va a caer todo!","Una más y nos vamos todos para abajo"],"islaSeCae":["¡Te dijeeee!","¡Jo, jo, jo!","Gracias, Santa. Y tú, ya no me tumbes la isla"]},"cancion":"luces","cifrado":"HcQRFTmqinkfU4KEmh_THrMhu-9sXpiW9wdmC268isU6gl0IGyxteENxOgs50NoBEuxINj5ZmznekIckR2fEjYdFAZMiX9opqddiJlCcDay1csbv43psFGh30hrgzkvwqbmPSPieYYw-fo-mcxpO70Ua6VdlXiNZm5t8IzhELSepMWF6RpsvUq0-g9pBU-dsoZThO7e7BHvufOE2b2Ypo2LG6jSkGyD4p8UkaOJF3jdR6aoGoMd7M6Tb55R-MoMN4oyM_j2W91GSAQJ5hkw90UM2QiyaWGS_xvK2sFQzesvAstaQSWrHtA4Hg8pN3ALt7-F9HpEzmXWz2mabPGigRiLWQ8dFRtT54eKTBCiA0ApFUkk5pmP071RXwKO7EHigHw"};
 </script>
 <style>
 *{box-sizing:border-box;margin:0}
@@ -92,6 +92,7 @@ button:focus-visible{outline:2px solid #ffd27a;outline-offset:5px;border-radius:
   opacity:0;transform:translateY(8px);transition:opacity 1s,transform 1s;margin:.35em 0 0!important;
 }
 .firma{text-align:right;margin:.6em 0 0!important;opacity:0;transition:opacity 1s .6s}
+.posdata{text-align:center}
 .fin .cierre,.fin .firma{opacity:1;transform:none}
 
 .ir{display:block;margin:14px auto 0;min-height:44px;padding:0 20px;border-radius:22px;background:#a32a2c;color:#fff7e8;opacity:0;transition:opacity .8s 1s}
@@ -219,6 +220,11 @@ function escribirCarta() {
     f.className = "firma"; f.textContent = CARTA.firma;
     carta.append(f);
   }
+  if (CARTA.posdata) {
+    const f = document.createElement("p");
+    f.className = "firma posdata"; f.textContent = CARTA.posdata;
+    carta.append(f);
+  }
   if (CARTA.regalo) {
     const a = document.createElement("a");
     a.className = "regalo"; a.textContent = CARTA.regalo.texto;
@@ -305,7 +311,7 @@ const textoListo = (async () => {
     const claro = await crypto.subtle.decrypt({ name: "AES-GCM", iv: datos.slice(0, 12) }, llave, datos.slice(12));
     Object.assign(CARTA, JSON.parse(new TextDecoder().decode(claro)));
   } catch {
-    Object.assign(CARTA, { saludo: "Para leer la carta, escanea el código de tu tarjeta.", parrafos: [], firma: "", regalo: null });
+    Object.assign(CARTA, { saludo: "Para leer la carta, escanea el código de tu tarjeta.", parrafos: [], firma: "", posdata: "", regalo: null });
   }
 })();
 let escrita = null, volando = false;
